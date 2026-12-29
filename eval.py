@@ -4,6 +4,7 @@ Chạy:  .venv\\Scripts\\python -X utf8 eval.py            chấm AI (đọc k�
        .venv\\Scripts\\python -X utf8 eval.py quy_tac    chấm bản quy tắc
 """
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 import loi
 
@@ -65,12 +66,20 @@ def main():
     if not quy_tac and not ai:
         sys.exit("Chưa có khóa trong khoa_api.env. Thử: eval.py quy_tac")
     print("Đang chấm:", "bản quy tắc" if quy_tac else f"AI qua {ai[0]}")
-    tat_ca = []
-    for ca in cac_ca():
+
+    def lay(ca):
         try:
-            kq = loi.trich_quy_tac(ca["phieu"]) if quy_tac else loi.trich_ai(ca["phieu"])
+            return loi.trich_quy_tac(ca["phieu"]) if quy_tac else loi.trich_ai(ca["phieu"])
         except loi.LoiAI as e:
-            sys.exit(f"{ca['ten']}: gọi AI lỗi, {e}")
+            return str(e)
+
+    tat_ca, ds = [], cac_ca()
+    with ThreadPoolExecutor(3) as nhom:
+        ket_qua = list(nhom.map(lay, ds))
+    for ca, kq in zip(ds, ket_qua):
+        if isinstance(kq, str):
+            print(f"\n=== {ca['ten']} === KHÔNG CHẤM ĐƯỢC: {kq}")
+            continue
         diem, ct = cham_ca(ca, kq)
         tat_ca.append(diem)
         print(f"\n=== {ca['ten']}" + ("" if quy_tac else f" | {kq[0]['mo_hinh']}") + " ===")
@@ -84,8 +93,9 @@ def main():
             print(f"  CHƯA NHẮC ĐỦ: {s['cau']} <{s['phieu']}>")
         for b in ct["bao_thua"]:
             print("  BÁO THỪA:", b)
-    print("\n=== KẾT QUẢ CHUNG ===")
-    hong = 0
+    print(f"\n=== KẾT QUẢ CHUNG: {len(tat_ca)}/{len(ds)} ca chấm được, "
+          f"{sum(bool(c.get('duyet')) for c in ds)} ca đã có người chuyên môn duyệt ===")
+    hong = len(ds) - len(tat_ca)
     for k, (tu, mau) in cong(tat_ca).items():
         ok = dat_nguong(k, tu, mau)
         hong += not ok

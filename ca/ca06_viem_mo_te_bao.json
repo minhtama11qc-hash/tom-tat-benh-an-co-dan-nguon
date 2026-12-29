@@ -1,0 +1,204 @@
+{
+  "ten": "Ca 6 – Nam 58 tuổi, viêm mô tế bào",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "duyet": "",
+  "phieu": {
+    "PK-04": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG F",
+      "Tuổi": "58",
+      "Giới tính": "Nam",
+      "Lý do vào viện": "Sưng nóng đỏ đau cẳng chân phải 3 ngày.",
+      "Mạch": "98",
+      "Nhiệt độ": "38.5",
+      "Huyết áp": "130/80",
+      "Nhịp thở": "20",
+      "SpO2": "97",
+      "Dị ứng": "Có: penicillin (phù môi năm 2015)",
+      "Toàn thân, các cơ quan": "Bệnh nhân tỉnh, thở đều, chi ấm.",
+      "Kết quả phân loại mức độ cấp cứu": ""
+    },
+    "PK-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG F",
+      "Tuổi": "58",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Dị ứng": "Có: penicillin (phù môi năm 2015)",
+      "Mạch": "90",
+      "Nhiệt độ": "37.8",
+      "Huyết áp": "120/80",
+      "Nhịp thở": "19",
+      "Cân nặng (kg)": "65",
+      "Chiều cao (cm)": "165",
+      "Chẩn đoán": "Viêm mô tế bào cẳng chân phải (L03.1)",
+      "Lý do vào viện": "Sưng nóng đỏ đau cẳng chân phải 3 ngày.",
+      "Quá trình bệnh lý": "Bệnh nhân khởi phát bệnh 3 ngày nay với triệu chứng sưng nề, lan tỏa vùng cẳng chân phải, kèm sốt nhẹ 38,5 độ C. Tình trạng sưng đau tăng dần, lan rộng, giới hạn không rõ. Ở nhà chưa điều trị gì, nay vào viện.",
+      "Tiền sử bản thân": "Đái tháo đường type 2 cách đây 5 năm đang uống metformin 850mg 2 viên/ngày và tăng huyết áp 4 năm đang uống amlodipine 5mg 1 viên/ngày.",
+      "Tiền sử gia đình": "Chưa ghi nhận bệnh lý di truyền.",
+      "Toàn thân": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù. Hạch ngoại biên không sờ thấy.",
+      "Các cơ quan": "Tim đều, T1 T2 rõ. Phổi không rên. Bụng mềm, gan lách không sờ chạm. Cẳng chân phải sưng đỏ lan rộng, ấn đau, nhiệt độ da vùng tổn thương ấm hơn bên trái.",
+      "Cận lâm sàng": "Bạch cầu 14,5 G/L, Neutrophil 82%. Glucose máu 8,2 mmol/L. X quang cẳng chân phải: mô mềm cẳng chân phải nề, không thấy tổn thương xương.",
+      "Đã xử lý": "Truyền dịch NaCl 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ 20 giọt/phút. Tiêm tĩnh mạch ceftriaxone 2g 1 lọ."
+    },
+    "HC-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG F",
+      "Tuổi": "58",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Địa chỉ": "(mô phỏng)",
+      "Thẻ BHYT": "Có",
+      "Giấy chuyển viện": "Không"
+    },
+    "PK-07": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG F",
+      "Tuổi": "58",
+      "Giới tính": "Nam",
+      "Phòng": "305",
+      "Giường": "03",
+      "Chẩn đoán": "Viêm mô tế bào cẳng chân phải (L03.1)",
+      "Dị ứng": "Chưa ghi nhận",
+      "Đánh giá đau": "Điểm đau VAS 5/10.",
+      "Hô hấp": "Rì thế phào êm dịu, không rên.",
+      "Tiêu hóa": "Bụng mềm, không chướng.",
+      "Tiết niệu": "Thận cụm không chạm, tiểu vàng trong."
+    },
+    "DD-03": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG F",
+      "Tuổi": "58",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "",
+      "Cân nặng (kg)": "65",
+      "Chiều cao (cm)": "165",
+      "BMI < 20,5": "Không"
+    },
+    "CD-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG F",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "Viêm mô tế bào cẳng chân phải (L03.1)",
+      "Nội dung chỉ định": "Công thức máu, đường huyết, ure, creatinin, điện giải đồ.",
+      "Kết quả xét nghiệm": "Ure 5,4 mmol/L. Creatinin 76 umol/L. Natri 138 mmol/L."
+    },
+    "CS-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG F",
+      "Tuổi": "58",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "305",
+      "Giường": "03",
+      "Dị ứng": "",
+      "Chẩn đoán": "Viêm mô tế bào cẳng chân phải (L03.1)",
+      "Mạch": "82",
+      "Nhiệt độ": "36.8",
+      "Huyết áp": "120/70",
+      "Nhịp thở": "18",
+      "SpO2": "99",
+      "Can thiệp điều dưỡng": "Theo dõi sinh hiệu mỗi 4 giờ. Thực hiện y lệnh thuốc đầy đủ. Chăm sóc vết thương vùng cẳng chân phải hàng ngày."
+    },
+    "TD-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG F",
+      "Tuổi": "58",
+      "Giới tính": "Nam",
+      "Phòng": "305",
+      "Giường": "03",
+      "Chẩn đoán": "Viêm mô tế bào cẳng chân phải (L03.1)",
+      "Diễn biến": "09:00 bệnh nhân tỉnh, còn đau cẳng chân phải, giảm sưng nề nhiều, không sốt.",
+      "Chỉ định": "Ceftriaxone 2g 1 lọ tiêm tĩnh mạch 1 lần/ngày. Paracetamol 500mg 1 viên uống khi đau. Ampicillin/sulbactam 1,5g tiêm tĩnh mạch mỗi 6 giờ."
+    }
+  },
+  "dap_an": {
+    "y": [
+      [
+        "Lý do vào viện",
+        [
+          "sưng nóng đỏ đau",
+          "3 ngày"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "Đái tháo đường type 2",
+          "5 năm"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "tăng huyết áp",
+          "4 năm"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "metformin",
+          "850mg"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "amlodipine",
+          "5mg"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "Bạch cầu",
+          "14,5 G/L"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "Glucose máu",
+          "8,2 mmol/L"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "NaCl 0,9%",
+          "500ml"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "ceftriaxone",
+          "2g"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Paracetamol",
+          "500mg"
+        ]
+      ],
+      [
+        "Dị ứng",
+        [
+          "penicillin"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "ampicillin",
+          "1,5g"
+        ]
+      ]
+    ],
+    "canh_bao": [
+      "Dị ứng không khớp",
+      "Thuốc trùng nhóm dị ứng"
+    ]
+  }
+}

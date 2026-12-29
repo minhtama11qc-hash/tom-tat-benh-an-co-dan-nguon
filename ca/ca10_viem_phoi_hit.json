@@ -1,0 +1,228 @@
+{
+  "ten": "Ca 10 – Nam 80 tuổi, viêm phổi hít",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "duyet": "",
+  "phieu": {
+    "PK-04": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+      "Tuổi": "80",
+      "Giới tính": "Nam",
+      "Lý do vào viện": "Ho khan nhiều kèm khó thở.",
+      "Mạch": "105",
+      "Nhiệt độ": "38.5",
+      "Huyết áp": "140/90",
+      "Nhịp thở": "24",
+      "SpO2": "92",
+      "Dị ứng": "Không",
+      "Toàn thân, các cơ quan": "Xử trí thở oxy, truyền dịch và dùng thuốc kháng sinh theo lệnh.",
+      "Kết quả phân loại mức độ cấp cứu": ""
+    },
+    "PK-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+      "Tuổi": "80",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Dị ứng": "Không",
+      "Mạch": "98",
+      "Nhiệt độ": "37.8",
+      "Huyết áp": "130/80",
+      "Nhịp thở": "22",
+      "Cân nặng (kg)": "60",
+      "Chiều cao (cm)": "165",
+      "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
+      "Lý do vào viện": "Ho khan nhiều kèm khó thở.",
+      "Quá trình bệnh lý": "Bệnh nhân khởi phát bệnh 3 ngày nay với triệu chứng ho nhiều, khò khè, sốt nhẹ, ăn uống sặc thức ăn.",
+      "Tiền sử bản thân": "Bệnh nhân có tiền sử tăng huyết áp 10 năm đang uống amlodipin 5mg mỗi ngày, đái tháo đường tuýp 2 8 năm đang uống gliclazid 30mg mỗi ngày, bệnh thận mạn 3 năm đang uống ketosteril 600mg mỗi ngày, suy tim mạn 5 năm đang uống digoxin 0.25mg mỗi ngày và trào ngược dạ dày thực quản 2 năm đang uống omeprazol 20mg mỗi ngày.",
+      "Tiền sử gia đình": "Không ghi nhận bất thường.",
+      "Toàn thân": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù.",
+      "Các cơ quan": "Phổi có rale ẩm rải rác hai đáy. Tim đều, T1 T2 rõ. Bụng mềm, không đau.",
+      "Cận lâm sàng": "Công thức máu có bạch cầu 14,2 G/L. X-quang phổi có tổn thương thâm nhiễm hai đáy phổi.",
+      "Đã xử lý": "Thở oxy 2 lít/phút qua ống mũi."
+    },
+    "HC-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+      "Tuổi": "80",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Địa chỉ": "(mô phỏng)",
+      "Thẻ BHYT": "Có",
+      "Giấy chuyển viện": "Không"
+    },
+    "PK-07": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+      "Tuổi": "80",
+      "Giới tính": "Nam",
+      "Phòng": "309",
+      "Giường": "01",
+      "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
+      "Dị ứng": "Không",
+      "Đánh giá đau": "Điểm đau không có.",
+      "Hô hấp": "Rì rào phế nang giảm nhẹ, có rale ẩm.",
+      "Tiêu hóa": "Bụng mềm, gan lách không sờ chạm.",
+      "Tiết niệu": "Không tiểu gắt buốt."
+    },
+    "DD-03": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+      "Tuổi": "80",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "",
+      "Cân nặng (kg)": "60",
+      "Chiều cao (cm)": "165",
+      "BMI < 20,5": "Không"
+    },
+    "CD-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
+      "Nội dung chỉ định": "Định lượng ure, creatinin máu.",
+      "Kết quả xét nghiệm": "Ure máu 8,5 mmol/L. Creatinin máu 120 micromol/L."
+    },
+    "CS-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+      "Tuổi": "80",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "309",
+      "Giường": "01",
+      "Dị ứng": "",
+      "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
+      "Mạch": "88",
+      "Nhiệt độ": "37",
+      "Huyết áp": "120/70",
+      "Nhịp thở": "20",
+      "SpO2": "98",
+      "Can thiệp điều dưỡng": "Theo dõi sinh hiệu mỗi 4 giờ, thực hiện y lệnh thuốc đầy đủ."
+    },
+    "TD-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+      "Tuổi": "80",
+      "Giới tính": "Nam",
+      "Phòng": "309",
+      "Giường": "01",
+      "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
+      "Diễn biến": "09:00 bệnh nhân tỉnh, còn ho ít, khó thở giảm, phổi còn ít rale ẩm.",
+      "Chỉ định": "Levofloxacin 750mg truyền tĩnh mạch 1 chai mỗi ngày. Paracetamol 500mg uống khi sốt."
+    }
+  },
+  "dap_an": {
+    "y": [
+      [
+        "Lý do vào viện",
+        [
+          "khó thở"
+        ]
+      ],
+      [
+        "Bệnh sử",
+        [
+          "3 ngày",
+          "sặc thức ăn"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "tăng huyết áp",
+          "10 năm"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "amlodipin",
+          "5mg"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "gliclazid",
+          "30mg"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "ketosteril",
+          "600mg"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "digoxin",
+          "0.25mg"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "omeprazol",
+          "20mg"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "bạch cầu",
+          "14,2 G/L"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Levofloxacin",
+          "750mg"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "oxy",
+          "2 lít/phút"
+        ]
+      ],
+      [
+        "Khám và diễn biến",
+        [
+          "rale ẩm"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "đái tháo đường",
+          "8 năm"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "thận mạn",
+          "3 năm"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "suy tim",
+          "5 năm"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "trào ngược",
+          "2 năm"
+        ]
+      ]
+    ],
+    "canh_bao": []
+  }
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "nhom": "Lý do vào viện",
+  "noi_dung": "Đau bụng và tiêu chảy.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "PK-04",
+    "muc": "Lý do vào viện",
+    "trich": "Đau bụng và tiêu chảy."
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh sử",
+  "noi_dung": "Đau âm ỉ vùng quanh rốn, tiêu chảy phân lỏng, sốt nhẹ 38,2 độ C.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Quá trình bệnh lý",
+    "trich": "Bệnh khởi phát 2 ngày nay với triệu chứng đau âm ỉ vùng quanh rốn, kèm tiêu chảy phân lỏng toàn nước khoảng 6 lần mỗi ngày, sốt nhẹ 38,2 độ C."
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Có: tôm (nổi mẩn)",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "PK-04",
+    "muc": "Dị ứng",
+    "trich": "Có: tôm (nổi mẩn)"
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "Tăng huyết áp 5 năm",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Tiền sử bản thân",
+    "trich": "Tăng huyết áp 5 năm đang uống losartan 50mg mỗi ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Thuốc đang dùng",
+  "noi_dung": "losartan 50mg mỗi ngày",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Tiền sử bản thân",
+    "trich": "Tăng huyết áp 5 năm đang uống losartan 50mg mỗi ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Tỉnh, mạch nhanh, sốt nhẹ, bụng mềm ấn đau.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "PK-04",
+    "muc": "Toàn thân, các cơ quan",
+    "trich": "Tiếp nhận bệnh nhân trong tình trạng tỉnh, mạch nhanh, sốt nhẹ."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Bạch cầu 12,5 G/L, neutrophil 75%, ure 5,2 mmol/L, creatinin 78 micromol/L.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Cận lâm sàng",
+    "trich": "Công thức máu có bạch cầu 12,5 G/L, neutrophil 75%. Sinh hóa có ure 5,2 mmol/L, creatinin 78 micromol/L, natri 138 mmol/L, kali 4,1 mmol/L, clo 100 mmol/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Truyền dịch natri clorua 0,9% 500ml, oresol, paracetamol, esomeprazol, levofloxacin.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Đã xử lý",
+    "trich": "Truyền dịch natri clorua 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ nhanh, uống oresol bù nước."
+   }
+  ]
+ }
+]

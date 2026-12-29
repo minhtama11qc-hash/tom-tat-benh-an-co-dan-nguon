@@ -244,9 +244,12 @@ for n, (ten, nhom) in enumerate(KHOI.items()):
                 chu += f" :red[{dau_thuoc(d)}]"
             if d["nhom"] in nhom and st.button(chu, key=f"y_{khoa}_{i}", type="tertiary", help=nghia(chu)):
                 xem_phieu([(n["phieu"], n["muc"]) for n in d["nguon"]], [n["trich"] for n in d["nguon"]])
-if sot:
-    with st.expander(f"⚠️ {len(sot)} câu trong phiếu chưa có đủ trong tóm tắt"):
-        st.markdown("\n".join(f"- {s['cau']} ({TEN[s['phieu']]})" for s in sot))
+nang = [s for s in sot if s["quan_trong"]]
+if nang:
+    st.warning("**AI chưa tóm tắt đủ, cần đọc thêm:**\n" + "\n".join(f"- {s['cau']} ({TEN[s['phieu']]})" for s in nang))
+if len(sot) > len(nang):
+    with st.expander(f"{len(sot) - len(nang)} câu khác chưa có đủ trong tóm tắt"):
+        st.markdown("\n".join(f"- {s['cau']} ({TEN[s['phieu']]})" for s in sot[len(nang):]))
 
 # ---------- 3. Xuất ----------
 dien = [o for o in loi.o_trung(phieu) if o["Đề xuất"]]
@@ -268,7 +271,8 @@ if dien:
                               f":gray[(từ {TEN[o['Nguồn']]})]" for o in dien))
 st.download_button(f"Xem xong {len(con)} việc ở trên để tải" if con else "Tải bản tóm tắt",
                    "\n".join(dong), "tom_tat.md", type="primary", disabled=bool(con))
-st.caption("Ca bệnh mô phỏng. Công cụ chỉ gom và đối chiếu thông tin, không chẩn đoán, không gợi ý điều trị. "
+st.caption("Ca bệnh mô phỏng" + (f", đã duyệt bởi {ca['duyet']}. " if ca.get("duyet") else ", chưa có người chuyên môn duyệt. ") +
+           "Công cụ chỉ gom và đối chiếu thông tin, không chẩn đoán, không gợi ý điều trị. "
            "Phiếu gốc không bị sửa.")
 
 # ---------- Chấm điểm (thanh bên) ----------

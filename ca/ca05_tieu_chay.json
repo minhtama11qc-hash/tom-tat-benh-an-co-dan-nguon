@@ -1,0 +1,202 @@
+{
+  "ten": "Ca 5 – Nữ 35 tuổi, tiêu chảy cấp",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "duyet": "",
+  "phieu": {
+    "PK-04": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+      "Tuổi": "35",
+      "Giới tính": "Nữ",
+      "Lý do vào viện": "Đau bụng và tiêu chảy.",
+      "Mạch": "98",
+      "Nhiệt độ": "38.2",
+      "Huyết áp": "130/80",
+      "Nhịp thở": "22",
+      "SpO2": "97",
+      "Dị ứng": "Có: tôm (nổi mẩn)",
+      "Toàn thân, các cơ quan": "Tiếp nhận bệnh nhân trong tình trạng tỉnh, mạch nhanh, sốt nhẹ.",
+      "Kết quả phân loại mức độ cấp cứu": ""
+    },
+    "PK-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+      "Tuổi": "35",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Dị ứng": "Có: tôm (nổi mẩn)",
+      "Mạch": "88",
+      "Nhiệt độ": "37",
+      "Huyết áp": "120/80",
+      "Nhịp thở": "20",
+      "Cân nặng (kg)": "55",
+      "Chiều cao (cm)": "160",
+      "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
+      "Lý do vào viện": "Đau bụng và tiêu chảy.",
+      "Quá trình bệnh lý": "Bệnh khởi phát 2 ngày nay với triệu chứng đau âm ỉ vùng quanh rốn, kèm tiêu chảy phân lỏng toàn nước khoảng 6 lần mỗi ngày, sốt nhẹ 38,2 độ C. Tự uống thuốc ở nhà không đỡ, vào viện.",
+      "Tiền sử bản thân": "Tăng huyết áp 5 năm đang uống losartan 50mg mỗi ngày.",
+      "Tiền sử gia đình": "Không ai mắc bệnh lý tương tự.",
+      "Toàn thân": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù. Mạch đều, rõ.",
+      "Các cơ quan": "Tim đều, T1, T2 rõ. Phổi không rên. Bụng mềm, ấn đau tức vùng thượng vị và quanh rốn. Gan lách không sờ thấy. Chạm thận âm tính.",
+      "Cận lâm sàng": "Công thức máu có bạch cầu 12,5 G/L, neutrophil 75%. Sinh hóa có ure 5,2 mmol/L, creatinin 78 micromol/L, natri 138 mmol/L, kali 4,1 mmol/L, clo 100 mmol/L.",
+      "Đã xử lý": "Truyền dịch natri clorua 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ nhanh, uống oresol bù nước."
+    },
+    "HC-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+      "Tuổi": "35",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Địa chỉ": "(mô phỏng)",
+      "Thẻ BHYT": "Có",
+      "Giấy chuyển viện": "Không"
+    },
+    "PK-07": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+      "Tuổi": "53",
+      "Giới tính": "Nữ",
+      "Phòng": "309",
+      "Giường": "04",
+      "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
+      "Dị ứng": "Có: tôm (nổi mẩn)",
+      "Đánh giá đau": "Đau bụng mức độ vừa, điểm số 4 trên thang điểm VAS.",
+      "Hô hấp": "Rì rào phế nang rõ, không rên ẩm, không rên nổ.",
+      "Tiêu hóa": "Bụng mềm, ấn đau quanh rốn, nhu động ruột 8 lần mỗi phút.",
+      "Tiết niệu": "Hố thắt lưng hai bên không đầy, tiểu buốt nhẹ."
+    },
+    "DD-03": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+      "Tuổi": "35",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "",
+      "Cân nặng (kg)": "55",
+      "Chiều cao (cm)": "160",
+      "BMI < 20,5": "Không"
+    },
+    "CD-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
+      "Nội dung chỉ định": "Tổng phân tích tế bào máu, sinh hóa máu ure creatinin điện giải đồ, tổng phân tích nước tiểu.",
+      "Kết quả xét nghiệm": "Đường huyết bất kỳ 5,6 mmol/L. AST 22 UI/L. ALT 25 UI/L."
+    },
+    "CS-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+      "Tuổi": "35",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "309",
+      "Giường": "04",
+      "Dị ứng": "",
+      "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
+      "Mạch": "80",
+      "Nhiệt độ": "36",
+      "Huyết áp": "120/70",
+      "Nhịp thở": "18",
+      "SpO2": "99",
+      "Can thiệp điều dưỡng": "Theo dõi sát sinh hiệu, hướng dẫn chế độ ăn lỏng, thực hiện y lệnh truyền dịch."
+    },
+    "TD-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+      "Tuổi": "35",
+      "Giới tính": "Nữ",
+      "Phòng": "309",
+      "Giường": "04",
+      "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
+      "Diễn biến": "09:00: Bệnh nhân đỡ đau bụng, còn đi cầu phân lỏng 1 lần, không sốt, tiếp tục theo dõi điều trị.",
+      "Chỉ định": "Paracetamol 500mg uống khi sốt. Esomeprazol 40mg tiêm tĩnh mạch 1 lọ mỗi ngày. Levofloxacin 500mg truyền tĩnh mạch 1 chai mỗi ngày. Oresol 1 gói pha uống khi khát."
+    }
+  },
+  "dap_an": {
+    "y": [
+      [
+        "Lý do vào viện",
+        [
+          "Đau bụng",
+          "tiêu chảy"
+        ]
+      ],
+      [
+        "Bệnh sử",
+        [
+          "2 ngày",
+          "38,2"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "Tăng huyết áp",
+          "5 năm"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "losartan",
+          "50mg"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "bạch cầu",
+          "12,5 G/L"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "neutrophil",
+          "75%"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "ure",
+          "5,2 mmol/L"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Paracetamol",
+          "500mg"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Esomeprazol",
+          "40mg"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Levofloxacin",
+          "500mg"
+        ]
+      ],
+      [
+        "Khám và diễn biến",
+        [
+          "đỡ đau bụng"
+        ]
+      ],
+      [
+        "Dị ứng",
+        [
+          "tôm"
+        ]
+      ]
+    ],
+    "canh_bao": [
+      "Tuổi không khớp"
+    ]
+  }
+}

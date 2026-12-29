@@ -1,0 +1,196 @@
+{
+  "ten": "Ca 4 – Nữ 66 tuổi, suy tim",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "duyet": "",
+  "phieu": {
+    "PK-04": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG D",
+      "Tuổi": "66",
+      "Giới tính": "Nữ",
+      "Lý do vào viện": "Khó thở.",
+      "Mạch": "105",
+      "Nhiệt độ": "37",
+      "Huyết áp": "140/90",
+      "Nhịp thở": "24",
+      "SpO2": "92",
+      "Dị ứng": "Không",
+      "Toàn thân, các cơ quan": "Nghỉ ngơi tại giường, theo dõi sát sinh hiệu.",
+      "Kết quả phân loại mức độ cấp cứu": ""
+    },
+    "PK-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG D",
+      "Tuổi": "66",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Dị ứng": "Không",
+      "Mạch": "98",
+      "Nhiệt độ": "36.8",
+      "Huyết áp": "130/80",
+      "Nhịp thở": "22",
+      "Cân nặng (kg)": "58",
+      "Chiều cao (cm)": "155",
+      "Chẩn đoán": "Suy tim (I50.9)",
+      "Lý do vào viện": "Khó thở.",
+      "Quá trình bệnh lý": "Bệnh nhân khởi phát khó thở cách đây 3 ngày, tăng dần khi gắng sức, kèm phù hai chi dưới.",
+      "Tiền sử bản thân": "Tăng huyết áp 5 năm đang uống losartan 50mg mỗi ngày và đái tháo đường tuyp 2 3 năm đang uống metformin 850mg mỗi ngày.",
+      "Tiền sử gia đình": "Không ghi nhận bất thường.",
+      "Toàn thân": "Bệnh nhân tỉnh, tiếp xúc tốt. Phù nhẹ hai chi dưới. Không xuất huyết dưới da.",
+      "Các cơ quan": "Tim đều, T1 T2 rõ, không nghe âm thổi. Phổi có ít ran ẩm ở đáy hai phế trường. Bụng mềm, không đau.",
+      "Cận lâm sàng": "Điện tâm đồ có hình ảnh dày thất trái. Xquang ngực thẳng có hình ảnh tim to và sung huyết phổi.",
+      "Đã xử lý": "Thở oxy 2 lít/phút qua ống mũi. Lợi tiểu furosemide 20mg tiêm tĩnh mạch 1 ống."
+    },
+    "HC-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG D",
+      "Tuổi": "66",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Địa chỉ": "(mô phỏng)",
+      "Thẻ BHYT": "Có",
+      "Giấy chuyển viện": "Không"
+    },
+    "PK-07": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG D",
+      "Tuổi": "66",
+      "Giới tính": "Nữ",
+      "Phòng": "304",
+      "Giường": "03",
+      "Chẩn đoán": "Suy tim (I50.9)",
+      "Dị ứng": "Không",
+      "Đánh giá đau": "Điểm đau 0 điểm.",
+      "Hô hấp": "Thở co kéo cơ hô hấp phụ ít.",
+      "Tiêu hóa": "Ăn uống kém, đại tiện bình thường.",
+      "Tiết niệu": "Tiểu vàng trong, khoảng 1200 ml mỗi ngày."
+    },
+    "DD-03": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG D",
+      "Tuổi": "66",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "",
+      "Cân nặng (kg)": "58",
+      "Chiều cao (cm)": "155",
+      "BMI < 20,5": "Không"
+    },
+    "CD-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG D",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "Suy tim (I50.9)",
+      "Nội dung chỉ định": "Công thức máu, sinh hóa máu, tổng phân tích nước tiểu.",
+      "Kết quả xét nghiệm": "Bạch cầu 9,5 G/L. Ure 7,5 mmol/L. Creatinin 98 umol/L. Natri máu 138 mmol/L."
+    },
+    "CS-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG D",
+      "Tuổi": "66",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "304",
+      "Giường": "03",
+      "Dị ứng": "",
+      "Chẩn đoán": "Suy tim (I50.9)",
+      "Mạch": "84",
+      "Nhiệt độ": "36.7",
+      "Huyết áp": "120/70",
+      "Nhịp thở": "20",
+      "SpO2": "9",
+      "Can thiệp điều dưỡng": "Thực hiện y lệnh thuốc, theo dõi số lượng nước tiểu mỗi ngày."
+    },
+    "TD-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG D",
+      "Tuổi": "66",
+      "Giới tính": "Nữ",
+      "Phòng": "304",
+      "Giường": "03",
+      "Chẩn đoán": "Suy tim (I50.9)",
+      "Diễn biến": "09:00: Bệnh nhân đỡ khó thở, giảm phù hai chi dưới, phổi còn ít ran ẩm.",
+      "Chỉ định": "Spironolactone 25mg uống 1 viên mỗi ngày. Furosemide 40mg uống 1 viên mỗi ngày."
+    }
+  },
+  "dap_an": {
+    "y": [
+      [
+        "Lý do vào viện",
+        [
+          "Khó thở"
+        ]
+      ],
+      [
+        "Bệnh sử",
+        [
+          "3 ngày",
+          "phù hai chi dưới"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "Tăng huyết áp",
+          "5 năm"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "đái tháo đường tuyp 2",
+          "3 năm"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "losartan",
+          "50mg"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "metformin",
+          "850mg"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "Bạch cầu",
+          "9,5 G/L"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "Ure",
+          "7,5 mmol/L"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "furosemide",
+          "20mg"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Spironolactone",
+          "25mg"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Thở oxy",
+          "2 lít/phút"
+        ]
+      ]
+    ],
+    "canh_bao": [
+      "SpO2 bất thường"
+    ]
+  }
+}

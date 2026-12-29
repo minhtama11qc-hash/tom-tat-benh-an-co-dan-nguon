@@ -7,7 +7,7 @@ from pathlib import Path
 
 import loi
 
-for tep in ("ca/ca1_viem_phoi.json", "ca/ca2_tiet_nieu.json"):
+for tep in ("ca/ca01_viem_phoi.json", "ca/ca02_tiet_nieu.json"):
     ca = loi.doc_ca(tep)
     dat, loai = loi.kiem_nguon(loi.trich_quy_tac(ca["phieu"]), ca["phieu"])
     assert not loai and not loi.chua_nhac(dat, ca["phieu"])
@@ -16,7 +16,7 @@ for tep in ("ca/ca1_viem_phoi.json", "ca/ca2_tiet_nieu.json"):
     print(tep, "| có nhắc", sum(r["Có nhắc"] for r in y), "| đúng nhóm", sum(r["Đúng nhóm"] for r in y), "/", len(y))
 
 # ô dị ứng đang mâu thuẫn thì không được tự điền
-p = loi.doc_ca("ca/ca1_viem_phoi.json")["phieu"]
+p = loi.doc_ca("ca/ca01_viem_phoi.json")["phieu"]
 o = {(r["Phiếu"], r["Ô trống"]): r for r in loi.o_trung(p)}
 assert o["CS-02", "Dị ứng"]["Đề xuất"] == ""
 assert len(p) == 8 and o["CD-02", "Phòng"]["Đề xuất"] == "305"
@@ -34,6 +34,7 @@ xau = [dk("Dị ứng aspirin", ("PK-01", "Dị ứng", "aspirin")),
        dk("amlodipin 10mg", ("PK-01", TS, "amlodipin 5mg/ngày")),
        dk("Phù", ("PK-01", "Toàn thân", "không phù")),
        dk("Không THA", ("PK-01", TS, "THA 10 năm")),
+       dk("Paracetamol, losartan", ("PK-01", "Đã xử lý", "Paracetamol 1g")),  # thuốc không có trong câu trích
        dk("THA", ("XX-99", TS, "THA 10 năm")), dk("THA")]
 dat, loai = loi.kiem_nguon(xau, p)
 assert not dat and len(loai) == len(xau)

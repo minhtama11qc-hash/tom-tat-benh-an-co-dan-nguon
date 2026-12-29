@@ -18,7 +18,9 @@ Kiểm tra: `test_loi.py`, `test_app.py`, `eval.py`, `benchmark.py`, chạy bằ
 
 - `mau_phieu/`: mẫu phiếu trống tải từ https://hsba.kcb.vn/catalog?mode=papers (29/12/2026)
   - 8 phiếu do nhóm tự chọn (PK-04, PK-01, HC-02, PK-07, DD-03, CD-02, CS-02, TD-01), chưa phải danh sách chính thức của đề
-- `ca/`: ca bệnh mô phỏng kèm đáp án; thêm ca bằng cách thêm file JSON cùng cấu trúc
+- `ca/`: 10 ca bệnh mô phỏng kèm đáp án: 8 ca có lỗi cài sẵn, 2 ca (09, 10) không có lỗi. AI soạn, **chưa có người chuyên môn duyệt**;
+  duyệt xong thì điền tên vào ô `duyet`
+- `tao_ca.py`: dùng AI soạn thêm ca, code cài lỗi vào để biết chắc đáp án
 - `loi.py`: trích dữ kiện, kiểm tra câu gốc, so khớp giữa các phiếu
 - `app.py`: giao diện một màn hình; phần kỹ thuật và chấm điểm nằm ở thanh bên
 - `VIET_TAT.md`: nghĩa các chữ viết tắt, app đọc để hiện khi rê chuột

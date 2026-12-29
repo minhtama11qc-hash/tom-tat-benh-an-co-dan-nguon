@@ -25,6 +25,8 @@ TU_DO = {
     "Can thiệp điều dưỡng": "Chăm sóc",
     "Toàn thân, các cơ quan": "Khám và diễn biến", "Nội dung chỉ định": "Điều trị",
     "Kết quả xét nghiệm": "Cận lâm sàng"}
+# sót câu có số hoặc tên thuốc ở các ô này thì phải báo rõ
+O_QUAN_TRONG = ["Tiền sử bản thân", "Cận lâm sàng", "Kết quả xét nghiệm", "Đã xử lý", "Chỉ định"]
 O_CHUNG = ["Họ và tên", "Tuổi", "Giới tính", "Khoa", "Phòng", "Giường", "Chẩn đoán", "Dị ứng",
            "Cân nặng (kg)", "Chiều cao (cm)"]
 # Danh mục rút gọn cho demo, CẦN người có chuyên môn duyệt và mở rộng.
@@ -173,6 +175,11 @@ def cac_so(s):
     return {x.replace(",", ".") for x in re.findall(r"(?<![\w.,])\d+(?:[.,]\d+)?", s)}
 
 
+def ten_rieng(s):
+    """Tên thuốc, tên xét nghiệm: từ không dấu dài từ 6 chữ cái, tiếng Việt thường hầu như không có."""
+    return set(re.findall(r"(?<!\w)[a-z]{6,}(?!\w)", s.casefold()))
+
+
 def kiem_nguon(du_kien, phieu):
     """Tách dữ kiện có câu gốc đúng và dữ kiện bị loại (kèm lý do)."""
     dat, loai = [], []
@@ -188,6 +195,8 @@ def kiem_nguon(du_kien, phieu):
             loai.append({**d, "ly_do": "Câu trích không có trong phiếu"})
         elif so_la:
             loai.append({**d, "ly_do": "Số không có trong câu gốc: " + ", ".join(sorted(so_la))})
+        elif ten_la := ten_rieng(d["noi_dung"]) - ten_rieng(gop):
+            loai.append({**d, "ly_do": "Tên không có trong câu trích: " + ", ".join(sorted(ten_la))})
         elif not max(pd_nguon) <= pd_viet <= sum(pd_nguon):
             loai.append({**d, "ly_do": "Lệch từ phủ định so với câu gốc"})
         else:
@@ -212,8 +221,9 @@ def chua_nhac(du_kien, phieu):
                         con = "" if c in t else con.replace(t, " ")
                 so_chu = len(re.findall(r"\w+", con))
                 if so_chu > len(re.findall(r"\w+", c)) / 2 or cac_so(c) - viet:
-                    kq.append({"phieu": ma, "muc": muc, "cau": cau})
-    return kq
+                    kq.append({"phieu": ma, "muc": muc, "cau": cau,
+                               "quan_trong": muc in O_QUAN_TRONG and bool(cac_so(c) or ten_rieng(c))})
+    return sorted(kq, key=lambda s: not s["quan_trong"])
 
 
 # ---------- So khớp giữa các phiếu (toàn bộ là code, không dùng AI) ----------

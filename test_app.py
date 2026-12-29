@@ -70,7 +70,7 @@ assert not at.exception and "429" in at.warning[0].value and nut(at, "Tim đều
 nut(at, "**62**").click().run()
 assert len(goi) == 1  # bấm nút khác không được gọi lại AI
 nut(at, "Thử gọi AI lại").click().run()
-assert not at.exception and not at.warning and len(goi) == 2
+assert not at.exception and len(goi) == 2 and "chưa tóm tắt đủ" in at.warning[0].value
 assert "trùng nhóm dị ứng" in nut(at, "Amoxicillin/clavulanat 1,2g").label
 assert any("chưa có đủ trong tóm tắt" in e.label for e in at.expander)
 nut(at, "amlodipin").click().run()

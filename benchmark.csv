@@ -1,0 +1,5 @@
+﻿Cách làm,Số lần trọn vẹn,Lỗi gọi,Giây mỗi ca (TB),Giây chậm nhất,Ý cần có xuất hiện trong tóm tắt,Dị ứng và thuốc đang dùng: đủ và đúng nhóm,Ý xếp đúng nhóm,Ý bị loại vì không khớp câu gốc,Câu gốc chưa được nhắc đủ,Độ dài so với bản gốc,Mâu thuẫn cài sẵn bắt được
+Quy tắc (không AI),1/1,0,0.0,0.0,100%,40%,88%,0%,0%,100%,100%
+gemini-3.8-flash,0/1,2,-,-,-,-,-,-,-,-,-
+gemini-3.6-flash,0/1,1,17.5,17.5,-,-,-,-,-,-,-
+gemini-3.5-flash-lite,1/1,0,3.7,4.1,96%,80%,96%,6%,22%,80%,100%

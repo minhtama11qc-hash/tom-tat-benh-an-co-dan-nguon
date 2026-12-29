@@ -1,0 +1,203 @@
+{
+  "ten": "Ca 3 – Nam 72 tuổi, đợt cấp COPD",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "duyet": "",
+  "phieu": {
+    "PK-04": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG C",
+      "Tuổi": "72",
+      "Giới tính": "Nam",
+      "Lý do vào viện": "Khó thở.",
+      "Mạch": "110",
+      "Nhiệt độ": "38.2",
+      "Huyết áp": "140/90",
+      "Nhịp thở": "26",
+      "SpO2": "88",
+      "Dị ứng": "Không",
+      "Toàn thân, các cơ quan": "Xử trí cắt cơn khó thở cấp, bù dịch và theo dõi sát sinh hiệu.",
+      "Kết quả phân loại mức độ cấp cứu": ""
+    },
+    "PK-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG C",
+      "Tuổi": "72",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Dị ứng": "Không",
+      "Mạch": "98",
+      "Nhiệt độ": "37.5",
+      "Huyết áp": "130/80",
+      "Nhịp thở": "22",
+      "Cân nặng (kg)": "60",
+      "Chiều cao (cm)": "165",
+      "Chẩn đoán": "Đợt cấp bệnh phổi tắc nghẽn mạn tính (J44.1)",
+      "Lý do vào viện": "Khó thở.",
+      "Quá trình bệnh lý": "Bệnh khởi phát cách nhập viện 3 ngày với triệu chứng ho khạc đàm trắng và khó thở tăng dần. Sáng nay khó thở nhiều, thở khò khè, nhập viện cấp cứu.",
+      "Tiền sử bản thân": "Bệnh phổi tắc nghẽn mạn tính 5 năm đang uống salmeterol 50mcg và tiotropium 18mcg. Tăng huyết áp 7 năm đang uống amlodipine 5mg.",
+      "Tiền sử gia đình": "Không ghi nhận bất thường.",
+      "Toàn thân": "Tỉnh táo, tiếp xúc tốt. Da niêm hồng. Không phù. Tuyến giáp không lớn.",
+      "Các cơ quan": "Phổi rít và ran ẩm hai bên. Tim đều, T1 T2 rõ, không nghe âm thổi. Bụng mềm, không đau. Cơn đau thắt lưng âm ỉ.",
+      "Cận lâm sàng": "Bạch cầu 12,5 G/L. Neutrophil 80%. X quang phổi có hình ảnh khí phế thũng và tăng đậm hai rốn phổi.",
+      "Đã xử lý": "Thở oxy 2 lít/phút. Khí dung ventolin 2,5mg kết hợp atrovent 0,25mg."
+    },
+    "HC-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG C",
+      "Tuổi": "72",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Địa chỉ": "(mô phỏng)",
+      "Thẻ BHYT": "Có",
+      "Giấy chuyển viện": "Không"
+    },
+    "PK-07": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG C",
+      "Tuổi": "72",
+      "Giới tính": "Nam",
+      "Phòng": "301",
+      "Giường": "01",
+      "Chẩn đoán": "Đợt cấp bệnh phổi tắc nghẽn mạn tính (J44.1)",
+      "Dị ứng": "Không",
+      "Đánh giá đau": "Điểm đau 2/10.",
+      "Hô hấp": "Khó thở nhiều, có sử dụng cơ hô hấp phụ, nghe phổi nhiều ran rít và ran ẩm hai đáy.",
+      "Tiêu hóa": "Bụng mềm, không chướng, gan lách không sờ chạm.",
+      "Tiết niệu": "Tiểu vàng trong, không buốt rắt."
+    },
+    "DD-03": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG C",
+      "Tuổi": "72",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "",
+      "Cân nặng (kg)": "70",
+      "Chiều cao (cm)": "165",
+      "BMI < 20,5": "Không"
+    },
+    "CD-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG C",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "Đợt cấp bệnh phổi tắc nghẽn mạn tính (J44.1)",
+      "Nội dung chỉ định": "Công thức máu, sinh hóa máu, khí máu động mạch, X quang phổi thẳng.",
+      "Kết quả xét nghiệm": "Ure 7,5 mmol/L. Creatinin 95 umol/L. Glucose 5,6 mmol/L."
+    },
+    "CS-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG C",
+      "Tuổi": "72",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "301",
+      "Giường": "01",
+      "Dị ứng": "",
+      "Chẩn đoán": "Đợt cấp bệnh phổi tắc nghẽn mạn tính (J44.1)",
+      "Mạch": "88",
+      "Nhiệt độ": "37",
+      "Huyết áp": "120/80",
+      "Nhịp thở": "20",
+      "SpO2": "96",
+      "Can thiệp điều dưỡng": "Thực hiện y lệnh thuốc, theo dõi mạch huyết áp SpO2 mỗi 4 giờ, vỗ rung long đàm."
+    },
+    "TD-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG C",
+      "Tuổi": "72",
+      "Giới tính": "Nam",
+      "Phòng": "301",
+      "Giường": "01",
+      "Chẩn đoán": "Đợt cấp bệnh phổi tắc nghẽn mạn tính (J44.1)",
+      "Diễn biến": "09:00 bệnh nhân tỉnh, còn ho khạc đàm trắng, đỡ khó thở, phổi còn ít ran rít.",
+      "Chỉ định": "Methylprednisolone 40mg 1 ống tĩnh mạch mỗi ngày. Salbutamol 2,5mg 1 ống khí dung qua mặt nạ mỗi 6 giờ. Azithromycin 500mg 1 viên uống mỗi ngày."
+    }
+  },
+  "dap_an": {
+    "y": [
+      [
+        "Lý do vào viện",
+        [
+          "Khó thở"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "phổi tắc nghẽn mạn tính",
+          "5 năm"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "Tăng huyết áp",
+          "7 năm"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "salmeterol",
+          "50mcg"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "tiotropium",
+          "18mcg"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "amlodipine",
+          "5mg"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "Bạch cầu",
+          "12,5 G/L"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "Neutrophil",
+          "80%"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Methylprednisolone",
+          "40mg"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Salbutamol",
+          "2,5mg"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "Azithromycin",
+          "500mg"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "oxy",
+          "2 lít/phút"
+        ]
+      ]
+    ],
+    "canh_bao": [
+      "Cân nặng không khớp"
+    ]
+  }
+}
