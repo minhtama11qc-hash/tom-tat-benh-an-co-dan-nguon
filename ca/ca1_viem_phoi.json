@@ -1,0 +1,93 @@
+{
+  "ten": "Ca 1 – Nam 68 tuổi, viêm phổi",
+  "phieu": {
+    "PK-04": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG A",
+      "Tuổi": "68",
+      "Giới tính": "Nam",
+      "Lý do vào viện": "Sốt, ho đờm vàng, khó thở",
+      "Mạch": "106",
+      "Nhiệt độ": "38.9",
+      "Huyết áp": "150/85",
+      "Nhịp thở": "26",
+      "SpO2": "92",
+      "Nguy cơ té ngã": "Trung bình",
+      "Trạng thái tinh thần": "Lo lắng",
+      "Dị ứng": "Có: penicillin",
+      "Toàn thân, các cơ quan": "Glasgow 15 điểm. Nói được câu ngắn, thở nhanh.",
+      "Kết quả phân loại mức độ cấp cứu": ""
+    },
+    "PK-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG A", "Tuổi": "68", "Giới tính": "Nam", "Nghề nghiệp": "Hưu trí", "Khoa": "Nội tổng hợp",
+      "Lý do vào viện": "Sốt, ho đờm vàng, khó thở",
+      "Quá trình bệnh lý": "Bệnh khởi phát 4 ngày trước với sốt cao nhất 39 độ, ho đờm vàng. Hai ngày nay khó thở tăng khi đi lại. Ở nhà tự uống paracetamol 500mg, có hạ sốt nhưng sốt lại.",
+      "Dị ứng": "Có: penicillin (nổi mề đay toàn thân năm 2019)",
+      "Tiền sử bản thân": "THA 10 năm, đang uống amlodipin 5mg/ngày. ĐTĐ type 2 6 năm, đang uống metformin 1000mg/ngày.",
+      "Tiền sử gia đình": "Bố bị THA",
+      "Toàn thân": "Tỉnh, tiếp xúc tốt. Môi hồng, không phù.",
+      "Mạch": "102", "Nhiệt độ": "38.7", "Huyết áp": "145/85", "Nhịp thở": "24", "Cân nặng (kg)": "62", "Chiều cao (cm)": "165",
+      "Các cơ quan": "Phổi phải nghe ran nổ vùng đáy. Tim đều. Bụng mềm.",
+      "Cận lâm sàng": "BC 15,2 G/L. CRP 96 mg/L. X-quang: đám mờ thùy dưới phổi phải.",
+      "Chẩn đoán": "Viêm phổi mắc phải cộng đồng (J18.9)",
+      "Đã xử lý": "Paracetamol 1g truyền tĩnh mạch lúc 07:30."
+    },
+    "HC-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG A",
+      "Tuổi": "68",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Địa chỉ": "(mô phỏng)",
+      "Thân nhân cần báo tin": "Con trai",
+      "Thẻ BHYT": "Có",
+      "Giấy chuyển viện": "Không"
+    },
+    "PK-07": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG A", "Tuổi": "68", "Giới tính": "Nam", "Phòng": "305", "Giường": "02",
+      "Chẩn đoán": "Viêm phổi mắc phải cộng đồng (J18.9)",
+      "Dị ứng": "Chưa ghi nhận",
+      "Đánh giá đau": "Có, 3 điểm, đau ngực phải khi ho",
+      "Hô hấp": "Khó thở, ho có đờm. Thở oxy 2 lít/phút.",
+      "Tiêu hóa": "Chế độ ăn tiểu đường, ăn nhạt. Ăn kém 3 ngày nay.",
+      "Nguy cơ té ngã": "Có, mức trung bình"
+    },
+    "DD-03": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG A", "Tuổi": "", "Giới tính": "Nam", "Khoa": "Nội tổng hợp", "Phòng": "", "Giường": "",
+      "Chẩn đoán": "",
+      "Cân nặng (kg)": "52", "Chiều cao (cm)": "165", "BMI < 20,5": "Không",
+      "Sụt cân 3 tháng": "Người bệnh không biết", "Ăn giảm 1 tuần": "Có"
+    },
+    "CD-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG A",
+      "Năm sinh": "1958",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "",
+      "Chẩn đoán": "Viêm phổi mắc phải cộng đồng (J18.9)",
+      "Nội dung chỉ định": "Glucose máu, creatinin máu.",
+      "Kết quả xét nghiệm": "Glucose máu 9,8 mmol/L. Creatinin 92 µmol/L."
+    },
+    "CS-02": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG A", "Tuổi": "68", "Giới tính": "Nam", "Khoa": "Nội tổng hợp", "Phòng": "305", "Giường": "02",
+      "Dị ứng": "", "Chẩn đoán": "",
+      "Mạch": "98", "Nhiệt độ": "38.1", "Huyết áp": "140/80", "Nhịp thở": "22", "SpO2": "95",
+      "Can thiệp điều dưỡng": "Cho nằm đầu cao, hướng dẫn ho khạc đờm."
+    },
+    "TD-01": {
+      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG A", "Tuổi": "68", "Giới tính": "Nam", "Phòng": "305", "Giường": "02",
+      "Chẩn đoán": "Viêm phổi mắc phải cộng đồng (J18.9)",
+      "Diễn biến": "08:30: Còn sốt 38,1 độ, SpO2 95% với oxy 2 lít/phút. Phổi phải còn ran nổ.",
+      "Chỉ định": "Amoxicillin/clavulanat 1,2g tiêm tĩnh mạch mỗi 8 giờ. Đường huyết mao mạch trước ăn 3 lần/ngày. Cấy đờm."
+    }
+  },
+  "dap_an": {
+    "y": [
+      ["Bệnh sử", ["4 ngày"]], ["Bệnh sử", ["khó thở tăng"]], ["Dị ứng", ["penicillin"]],
+      ["Tiền sử", ["THA"]], ["Tiền sử", ["ĐTĐ"]],
+      ["Thuốc đang dùng", ["amlodipin", "5mg"]], ["Thuốc đang dùng", ["metformin", "1000mg"]],
+      ["Khám và diễn biến", ["ran nổ"]], ["Cận lâm sàng", ["CRP", "96"]], ["Cận lâm sàng", ["X-quang"]], ["Cận lâm sàng", ["creatinin", "92"]],
+      ["Điều trị", ["amoxicillin"]], ["Điều trị", ["đường huyết"]], ["Điều trị", ["cấy đờm"]]
+    ],
+    "canh_bao": ["Dị ứng không khớp", "Thuốc trùng nhóm dị ứng", "Cân nặng không khớp", "BMI không khớp"]
+  }
+}

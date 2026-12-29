@@ -1,0 +1,248 @@
+[
+ {
+  "nhom": "Lý do vào viện",
+  "noi_dung": "Sốt, ho đờm vàng, khó thở.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-04",
+    "muc": "Lý do vào viện",
+    "trich": "Sốt, ho đờm vàng, khó thở"
+   },
+   {
+    "phieu": "PK-01",
+    "muc": "Lý do vào viện",
+    "trich": "Sốt, ho đờm vàng, khó thở"
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh sử",
+  "noi_dung": "Bệnh khởi phát 4 ngày trước với sốt cao nhất 39 độ, ho đờm vàng, 2 ngày nay khó thở tăng.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Quá trình bệnh lý",
+    "trich": "Bệnh khởi phát 4 ngày trước với sốt cao nhất 39 độ, ho đờm vàng. Hai ngày nay khó thở tăng khi đi lại."
+   }
+  ]
+ },
+ {
+  "nhom": "Thuốc đang dùng",
+  "noi_dung": "Ở nhà tự uống paracetamol 500mg, có hạ sốt nhưng sốt lại.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Quá trình bệnh lý",
+    "trich": "Ở nhà tự uống paracetamol 500mg, có hạ sốt nhưng sốt lại."
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Có dị ứng penicillin, nổi mề đay toàn thân năm 2019.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-04",
+    "muc": "Dị ứng",
+    "trich": "Có: penicillin"
+   },
+   {
+    "phieu": "PK-01",
+    "muc": "Dị ứng",
+    "trich": "Có: penicillin (nổi mề đay toàn thân năm 2019)"
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Chưa ghi nhận dị ứng.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-07",
+    "muc": "Dị ứng",
+    "trich": "Chưa ghi nhận"
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "THA 10 năm, ĐTĐ type 2 6 năm. Bố bị THA.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Tiền sử bản thân",
+    "trich": "THA 10 năm, đang uống amlodipin 5mg/ngày. ĐTĐ type 2 6 năm, đang uống metformin 1000mg/ngày."
+   },
+   {
+    "phieu": "PK-01",
+    "muc": "Tiền sử gia đình",
+    "trich": "Bố bị THA"
+   }
+  ]
+ },
+ {
+  "nhom": "Thuốc đang dùng",
+  "noi_dung": "Đang uống amlodipin 5mg/ngày, metformin 1000mg/ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Tiền sử bản thân",
+    "trich": " đang uống amlodipin 5mg/ngày. ĐTĐ type 2 6 năm, đang uống metformin 1000mg/ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Glasgow 15 điểm, nói được câu ngắn, thở nhanh, tỉnh, tiếp xúc tốt, môi hồng, không phù.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-04",
+    "muc": "Toàn thân, các cơ quan",
+    "trich": "Glasgow 15 điểm. Nói được câu ngắn, thở nhanh."
+   },
+   {
+    "phieu": "PK-01",
+    "muc": "Toàn thân",
+    "trich": "Tỉnh, tiếp xúc tốt. Môi hồng, không phù."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Phổi phải nghe ran nổ vùng đáy, tim đều, bụng mềm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Các cơ quan",
+    "trich": "Phổi phải nghe ran nổ vùng đáy. Tim đều. Bụng mềm."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Khó thở, ho đờm, đau ngực phải khi ho (3 điểm), thở oxy 2 lít/phút, ăn kém 3 ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-07",
+    "muc": "Đánh giá đau",
+    "trich": "Có, 3 điểm, đau ngực phải khi ho"
+   },
+   {
+    "phieu": "PK-07",
+    "muc": "Hô hấp",
+    "trich": "Khó thở, ho có đờm. Thở oxy 2 lít/phút."
+   },
+   {
+    "phieu": "PK-07",
+    "muc": "Tiêu hóa",
+    "trich": "Ăn kém 3 ngày nay."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "08:30: Còn sốt 38,1 độ, SpO2 95% với oxy 2 lít/phút, phổi phải còn ran nổ.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "TD-01",
+    "muc": "Diễn biến",
+    "trich": "08:30: Còn sốt 38,1 độ, SpO2 95% với oxy 2 lít/phút. Phổi phải còn ran nổ."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "BC 15,2 G/L, CRP 96 mg/L, X-quang đám mờ thùy dưới phổi phải.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Cận lâm sàng",
+    "trich": "BC 15,2 G/L. CRP 96 mg/L. X-quang: đám mờ thùy dưới phổi phải."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Glucose máu 9,8 mmol/L, Creatinin 92 µmol/L.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "CD-02",
+    "muc": "Kết quả xét nghiệm",
+    "trich": "Glucose máu 9,8 mmol/L. Creatinin 92 µmol/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Paracetamol 1g truyền tĩnh mạch lúc 07:30.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-01",
+    "muc": "Đã xử lý",
+    "trich": "Paracetamol 1g truyền tĩnh mạch lúc 07:30."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Chỉ định xét nghiệm Glucose máu, creatinin máu.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "CD-02",
+    "muc": "Nội dung chỉ định",
+    "trich": "Glucose máu, creatinin máu."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Amoxicillin/clavulanat 1,2g tiêm tĩnh mạch mỗi 8 giờ, đo đường huyết mao mạch 3 lần/ngày, cấy đờm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "TD-01",
+    "muc": "Chỉ định",
+    "trich": "Amoxicillin/clavulanat 1,2g tiêm tĩnh mạch mỗi 8 giờ. Đường huyết mao mạch trước ăn 3 lần/ngày. Cấy đờm."
+   }
+  ]
+ },
+ {
+  "nhom": "Chăm sóc",
+  "noi_dung": "Chế độ ăn tiểu đường, ăn nhạt.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "PK-07",
+    "muc": "Tiêu hóa",
+    "trich": "Chế độ ăn tiểu đường, ăn nhạt."
+   }
+  ]
+ },
+ {
+  "nhom": "Chăm sóc",
+  "noi_dung": "Cho nằm đầu cao, hướng dẫn ho khạc đờm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "CS-02",
+    "muc": "Can thiệp điều dưỡng",
+    "trich": "Cho nằm đầu cao, hướng dẫn ho khạc đờm."
+   }
+  ]
+ }
+]
