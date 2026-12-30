@@ -1,10 +1,10 @@
 {
   "ten": "Ca 10 – Nam 80 tuổi, viêm phổi hít",
-  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án; đã chuyển sang mẫu Thông tư 32/2023/TT-BYT",
   "duyet": "",
   "phieu": {
-    "PK-04": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+    "39/BV2": {
+      "Họ và tên": "NGÔ VĂN PHÚC",
       "Tuổi": "80",
       "Giới tính": "Nam",
       "Lý do vào viện": "Ho khan nhiều kèm khó thở.",
@@ -13,78 +13,84 @@
       "Huyết áp": "140/90",
       "Nhịp thở": "24",
       "SpO2": "92",
+      "BMI": "22.0",
+      "Thang điểm Glasgow": "",
+      "Nguy cơ té ngã": "",
+      "Trạng thái tinh thần": "",
       "Dị ứng": "Không",
-      "Toàn thân, các cơ quan": "Xử trí thở oxy, truyền dịch và dùng thuốc kháng sinh theo lệnh.",
       "Kết quả phân loại mức độ cấp cứu": ""
     },
-    "PK-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+    "29/BV2": {
+      "Họ và tên": "NGÔ VĂN PHÚC",
       "Tuổi": "80",
       "Giới tính": "Nam",
+      "Nghề nghiệp": "",
       "Khoa": "Nội tổng hợp",
-      "Dị ứng": "Không",
-      "Mạch": "98",
-      "Nhiệt độ": "37.8",
-      "Huyết áp": "130/80",
-      "Nhịp thở": "22",
-      "Cân nặng (kg)": "60",
-      "Chiều cao (cm)": "165",
-      "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
       "Lý do vào viện": "Ho khan nhiều kèm khó thở.",
       "Quá trình bệnh lý": "Bệnh nhân khởi phát bệnh 3 ngày nay với triệu chứng ho nhiều, khò khè, sốt nhẹ, ăn uống sặc thức ăn.",
       "Tiền sử bản thân": "Bệnh nhân có tiền sử tăng huyết áp 10 năm đang uống amlodipin 5mg mỗi ngày, đái tháo đường tuýp 2 8 năm đang uống gliclazid 30mg mỗi ngày, bệnh thận mạn 3 năm đang uống ketosteril 600mg mỗi ngày, suy tim mạn 5 năm đang uống digoxin 0.25mg mỗi ngày và trào ngược dạ dày thực quản 2 năm đang uống omeprazol 20mg mỗi ngày.",
       "Tiền sử gia đình": "Không ghi nhận bất thường.",
       "Toàn thân": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù.",
-      "Các cơ quan": "Phổi có rale ẩm rải rác hai đáy. Tim đều, T1 T2 rõ. Bụng mềm, không đau.",
-      "Cận lâm sàng": "Công thức máu có bạch cầu 14,2 G/L. X-quang phổi có tổn thương thâm nhiễm hai đáy phổi.",
-      "Đã xử lý": "Thở oxy 2 lít/phút qua ống mũi."
+      "Mạch": "98",
+      "Nhiệt độ": "37.8",
+      "Huyết áp": "130/80",
+      "Nhịp thở": "22",
+      "Cân nặng (kg)": "60",
+      "Các bộ phận": "Phổi có rale ẩm rải rác hai đáy. Tim đều, T1 T2 rõ. Bụng mềm, không đau.",
+      "Tóm tắt kết quả lâm sàng": "Công thức máu có bạch cầu 14,2 G/L. X-quang phổi có tổn thương thâm nhiễm hai đáy phổi.",
+      "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
+      "Đã xử lý": "Xử trí thở oxy, truyền dịch và dùng thuốc kháng sinh theo lệnh. Thở oxy 2 lít/phút qua ống mũi."
     },
-    "HC-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+    "40/BV2": {
+      "Họ và tên": "NGÔ VĂN PHÚC",
       "Tuổi": "80",
       "Giới tính": "Nam",
       "Khoa": "Nội tổng hợp",
-      "Địa chỉ": "(mô phỏng)",
+      "Địa chỉ": "Số 10 đường Ví Dụ, phường Mô Phỏng",
+      "Thân nhân cần báo tin": "Con trai: Ngô Văn Tín, 0000 000 010 (số giả)",
       "Thẻ BHYT": "Có",
       "Giấy chuyển viện": "Không"
     },
-    "PK-07": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+    "44/BV2": {
+      "Họ và tên": "NGÔ VĂN PHÚC",
       "Tuổi": "80",
       "Giới tính": "Nam",
-      "Phòng": "309",
-      "Giường": "01",
+      "Chuyển từ": "Khoa Cấp cứu",
+      "Khoa": "Nội tổng hợp",
       "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
+      "Đau": "Điểm đau không có.",
+      "Nguy cơ té ngã": "",
       "Dị ứng": "Không",
-      "Đánh giá đau": "Điểm đau không có.",
+      "Liều thở oxy": "",
+      "Dinh dưỡng": ""
+    },
+    "01/BV1": {
+      "Họ và tên": "NGÔ VĂN PHÚC",
+      "Tuổi": "80",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Giường": "",
+      "Dị ứng": "Không",
+      "Cân nặng (kg)": "60",
       "Hô hấp": "Rì rào phế nang giảm nhẹ, có rale ẩm.",
       "Tiêu hóa": "Bụng mềm, gan lách không sờ chạm.",
-      "Tiết niệu": "Không tiểu gắt buốt."
+      "Thận - Tiết niệu - Sinh dục": "Không tiểu gắt buốt.",
+      "Các xét nghiệm cận lâm sàng cần làm": "",
+      "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)"
     },
-    "DD-03": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+    "16/BV2": {
+      "Họ và tên": "NGÔ VĂN PHÚC",
       "Tuổi": "80",
       "Giới tính": "Nam",
       "Khoa": "Nội tổng hợp",
       "Phòng": "",
       "Giường": "",
-      "Chẩn đoán": "",
-      "Cân nặng (kg)": "60",
-      "Chiều cao (cm)": "165",
-      "BMI < 20,5": "Không"
-    },
-    "CD-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
-      "Giới tính": "Nam",
-      "Khoa": "Nội tổng hợp",
-      "Phòng": "",
-      "Giường": "",
       "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
-      "Nội dung chỉ định": "Định lượng ure, creatinin máu.",
+      "Yêu cầu xét nghiệm": "Định lượng ure, creatinin máu.",
       "Kết quả xét nghiệm": "Ure máu 8,5 mmol/L. Creatinin máu 120 micromol/L."
     },
-    "CS-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+    "38/BV2": {
+      "Họ và tên": "NGÔ VĂN PHÚC",
       "Tuổi": "80",
       "Giới tính": "Nam",
       "Khoa": "Nội tổng hợp",
@@ -97,16 +103,18 @@
       "Huyết áp": "120/70",
       "Nhịp thở": "20",
       "SpO2": "98",
+      "BMI": "22.0",
       "Can thiệp điều dưỡng": "Theo dõi sinh hiệu mỗi 4 giờ, thực hiện y lệnh thuốc đầy đủ."
     },
-    "TD-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG J",
+    "36/BV2": {
+      "Họ và tên": "NGÔ VĂN PHÚC",
       "Tuổi": "80",
       "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
       "Phòng": "309",
       "Giường": "01",
       "Chẩn đoán": "Viêm phổi do hít phải thức ăn (J69.0)",
-      "Diễn biến": "09:00 bệnh nhân tỉnh, còn ho ít, khó thở giảm, phổi còn ít rale ẩm.",
+      "Diễn biến bệnh": "09:00 bệnh nhân tỉnh, còn ho ít, khó thở giảm, phổi còn ít rale ẩm.",
       "Chỉ định": "Levofloxacin 750mg truyền tĩnh mạch 1 chai mỗi ngày. Paracetamol 500mg uống khi sốt."
     }
   },

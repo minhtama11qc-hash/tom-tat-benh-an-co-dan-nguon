@@ -1,0 +1,245 @@
+[
+ {
+  "nhom": "Lý do vào viện",
+  "noi_dung": "Ho khan nhiều kèm khó thở.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Ho khan nhiều kèm khó thở."
+   },
+   {
+    "phieu": "29/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Ho khan nhiều kèm khó thở."
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh sử",
+  "noi_dung": "Khởi phát bệnh 3 ngày với ho nhiều, khò khè, sốt nhẹ, ăn uống sặc thức ăn.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Quá trình bệnh lý",
+    "trich": "Bệnh nhân khởi phát bệnh 3 ngày nay với triệu chứng ho nhiều, khò khè, sốt nhẹ, ăn uống sặc thức ăn."
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Không dị ứng.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   },
+   {
+    "phieu": "44/BV2",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "Tăng huyết áp 10 năm, đái tháo đường tuýp 2 8 năm, bệnh thận mạn 3 năm, suy tim mạn 5 năm, trào ngược dạ dày thực quản 2 năm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "Bệnh nhân có tiền sử tăng huyết áp 10 năm đang uống amlodipin 5mg mỗi ngày, đái tháo đường tuýp 2 8 năm đang uống gliclazid 30mg mỗi ngày, bệnh thận mạn 3 năm đang uống ketosteril 600mg mỗi ngày, suy tim mạn 5 năm đang uống digoxin 0.25mg mỗi ngày và trào ngược dạ dày thực quản 2 năm đang uống omeprazol 20mg mỗi ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "Gia đình không ghi nhận bất thường.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử gia đình",
+    "trich": "Không ghi nhận bất thường."
+   }
+  ]
+ },
+ {
+  "nhom": "Thuốc đang dùng",
+  "noi_dung": "Amlodipin 5mg mỗi ngày, gliclazid 30mg mỗi ngày, ketosteril 600mg mỗi ngày, digoxin 0.25mg mỗi ngày, omeprazol 20mg mỗi ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "Bệnh nhân có tiền sử tăng huyết áp 10 năm đang uống amlodipin 5mg mỗi ngày, đái tháo đường tuýp 2 8 năm đang uống gliclazid 30mg mỗi ngày, bệnh thận mạn 3 năm đang uống ketosteril 600mg mỗi ngày, suy tim mạn 5 năm đang uống digoxin 0.25mg mỗi ngày và trào ngược dạ dày thực quản 2 năm đang uống omeprazol 20mg mỗi ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Tỉnh táo, tiếp xúc tốt, da niêm mạc hồng, không phù.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Toàn thân",
+    "trich": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Phổi có rale ẩm rải rác hai đáy, tim đều, T1 T2 rõ, bụng mềm, không đau.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Các bộ phận",
+    "trich": "Phổi có rale ẩm rải rác hai đáy. Tim đều, T1 T2 rõ. Bụng mềm, không đau."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Điểm đau không có.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "44/BV2",
+    "muc": "Đau",
+    "trich": "Điểm đau không có."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Rì rào phế nang giảm nhẹ, có rale ẩm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Hô hấp",
+    "trich": "Rì rào phế nang giảm nhẹ, có rale ẩm."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Bụng mềm, gan lách không sờ chạm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Tiêu hóa",
+    "trich": "Bụng mềm, gan lách không sờ chạm."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Không tiểu gắt buốt.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Thận - Tiết niệu - Sinh dục",
+    "trich": "Không tiểu gắt buốt."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "09:00 bệnh nhân tỉnh, còn ho ít, khó thở giảm, phổi còn ít rale ẩm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "36/BV2",
+    "muc": "Diễn biến bệnh",
+    "trich": "09:00 bệnh nhân tỉnh, còn ho ít, khó thở giảm, phổi còn ít rale ẩm."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Bạch cầu 14,2 G/L, X-quang phổi có tổn thương thâm nhiễm hai đáy phổi.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tóm tắt kết quả lâm sàng",
+    "trich": "Công thức máu có bạch cầu 14,2 G/L. X-quang phổi có tổn thương thâm nhiễm hai đáy phổi."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Ure máu 8,5 mmol/L, Creatinin máu 120 micromol/L.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Kết quả xét nghiệm",
+    "trich": "Ure máu 8,5 mmol/L. Creatinin máu 120 micromol/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Xử trí thở oxy 2 lít/phút qua ống mũi, truyền dịch và dùng kháng sinh theo lệnh.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Đã xử lý",
+    "trich": "Xử trí thở oxy, truyền dịch và dùng thuốc kháng sinh theo lệnh. Thở oxy 2 lít/phút qua ống mũi."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Định lượng ure, creatinin máu.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Yêu cầu xét nghiệm",
+    "trich": "Định lượng ure, creatinin máu."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Levofloxacin 750mg truyền tĩnh mạch 1 chai/ngày, Paracetamol 500mg uống khi sốt.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "36/BV2",
+    "muc": "Chỉ định",
+    "trich": "Levofloxacin 750mg truyền tĩnh mạch 1 chai mỗi ngày. Paracetamol 500mg uống khi sốt."
+   }
+  ]
+ },
+ {
+  "nhom": "Chăm sóc",
+  "noi_dung": "Theo dõi sinh hiệu mỗi 4 giờ, thực hiện y lệnh thuốc đầy đủ.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "38/BV2",
+    "muc": "Can thiệp điều dưỡng",
+    "trich": "Theo dõi sinh hiệu mỗi 4 giờ, thực hiện y lệnh thuốc đầy đủ."
+   }
+  ]
+ }
+]

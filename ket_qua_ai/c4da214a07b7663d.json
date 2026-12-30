@@ -5,7 +5,19 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-04",
+    "phieu": "39/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Mệt mỏi và khát nước nhiều 3 ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Lý do vào viện",
+  "noi_dung": "Mệt mỏi và khát nước nhiều 3 ngày.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
     "muc": "Lý do vào viện",
     "trich": "Mệt mỏi và khát nước nhiều 3 ngày."
    }
@@ -13,11 +25,11 @@
  },
  {
   "nhom": "Bệnh sử",
-  "noi_dung": "Mệt mỏi nhiều, uống nước nhiều, tiểu nhiều, không sốt, không đau ngực.",
+  "noi_dung": "Cách nhập viện 3 ngày mệt mỏi nhiều, uống nước nhiều, tiểu nhiều, không sốt, không đau ngực.",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Quá trình bệnh lý",
     "trich": "Cách nhập viện 3 ngày bệnh nhân xuất hiện mệt mỏi nhiều, uống nước nhiều, tiểu nhiều, không sốt, không đau ngực."
    }
@@ -29,7 +41,31 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-04",
+    "phieu": "39/BV2",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Không",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "44/BV2",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Không",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
     "muc": "Dị ứng",
     "trich": "Không"
    }
@@ -41,7 +77,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Tiền sử bản thân",
     "trich": "Đái tháo đường type 2 5 năm đang uống metformin 850mg 2 viên/ngày và gliclazide 60mg 1 viên/ngày, tăng huyết áp 4 năm đang uống amlodipine 5mg 1 viên/ngày."
    }
@@ -53,7 +89,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Tiền sử bản thân",
     "trich": "Đái tháo đường type 2 5 năm đang uống metformin 850mg 2 viên/ngày và gliclazide 60mg 1 viên/ngày, tăng huyết áp 4 năm đang uống amlodipine 5mg 1 viên/ngày."
    }
@@ -61,17 +97,17 @@
  },
  {
   "nhom": "Khám và diễn biến",
-  "noi_dung": "Bệnh nhân tỉnh, tiếp xúc tốt, da niêm hồng, không phù, tim đều, phổi không rang, bụng mềm.",
+  "noi_dung": "Tỉnh táo, tiếp xúc tốt. Da niêm hồng. Không phù. Tim đều, T1 T2 rõ. Phổi không rang. Bụng mềm, ấn không đau.",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Toàn thân",
     "trich": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm hồng. Không phù."
    },
    {
-    "phieu": "PK-01",
-    "muc": "Các cơ quan",
+    "phieu": "29/BV2",
+    "muc": "Các bộ phận",
     "trich": "Tim đều, T1 T2 rõ. Phổi không rang. Bụng mềm, ấn không đau."
    }
   ]
@@ -82,21 +118,79 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
-    "muc": "Cận lâm sàng",
+    "phieu": "29/BV2",
+    "muc": "Tóm tắt kết quả lâm sàng",
     "trich": "Đường huyết mao mạch 18,5 mmol/L. HbA1c 10,2%. X quang phổi thẳng chưa ghi nhận bất thường."
    }
   ]
  },
  {
   "nhom": "Điều trị",
-  "noi_dung": "Truyền dịch natri clorua 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ 20 giọt/phút.",
+  "noi_dung": "Mắc monitor theo dõi sinh hiệu liên tục. Thở oxy mũi 2 lít/phút. Truyền dịch natri clorua 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ 20 giọt/phút.",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Đã xử lý",
-    "trich": "Truyền dịch natri clorua 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ 20 giọt/phút."
+    "trich": "Mắc monitor theo dõi sinh hiệu liên tục. Thở oxy mũi 2 lít/phút. Truyền dịch natri clorua 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ 20 giọt/phút."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Điểm đau 0 điểm.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "44/BV2",
+    "muc": "Đau",
+    "trich": "Điểm đau 0 điểm."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Nhịp thở đều, không co kéo cơ hô hấp phụ. Ăn uống kém, đại tiện bình thường. Tiểu vàng trong, số lượng khoảng 2,0 lít/ngày.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Hô hấp",
+    "trich": "Nhịp thở đều, không co kéo cơ hô hấp phụ."
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Tiêu hóa",
+    "trich": "Ăn uống kém, đại tiện bình thường."
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Thận - Tiết niệu - Sinh dục",
+    "trich": "Tiểu vàng trong, số lượng khoảng 2,0 lít/ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Đo điện tâm đồ.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Các xét nghiệm cận lâm sàng cần làm",
+    "trich": "Đo điện tâm đồ."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Tổng phân tích tế bào máu ngoại vi, ure, creatinin.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Yêu cầu xét nghiệm",
+    "trich": "Tổng phân tích tế bào máu ngoại vi, ure, creatinin."
    }
   ]
  },
@@ -106,21 +200,9 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "CD-02",
+    "phieu": "16/BV2",
     "muc": "Kết quả xét nghiệm",
     "trich": "Ure 7,5 mmol/L. Creatinin 95 micromol/L. Bạch cầu 9,2 G/L."
-   }
-  ]
- },
- {
-  "nhom": "Điều trị",
-  "noi_dung": "Đo điện tâm đồ, tổng phân tích tế bào máu ngoại vi, ure, creatinin.",
-  "mo_hinh": "gemini-3.5-flash-lite",
-  "nguon": [
-   {
-    "phieu": "CD-02",
-    "muc": "Nội dung chỉ định",
-    "trich": "Đo điện tâm đồ, tổng phân tích tế bào máu ngoại vi, ure, creatinin."
    }
   ]
  },
@@ -130,7 +212,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "CS-02",
+    "phieu": "38/BV2",
     "muc": "Can thiệp điều dưỡng",
     "trich": "Theo dõi sát dấu hiệu sinh tồn mỗi 4 giờ. Thực hiện y lệnh thuốc chính xác."
    }
@@ -142,8 +224,8 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "TD-01",
-    "muc": "Diễn biến",
+    "phieu": "36/BV2",
+    "muc": "Diễn biến bệnh",
     "trich": "08:00 bệnh nhân tỉnh, còn mệt ít, không khó thở, đường huyết giảm còn 12,0 mmol/L."
    }
   ]
@@ -154,7 +236,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "TD-01",
+    "phieu": "36/BV2",
     "muc": "Chỉ định",
     "trich": "Insulin regular 4 đơn vị tiêm dưới da trước ăn 3 lần/ngày. Atorvastatin 20mg 1 viên uống tối."
    }

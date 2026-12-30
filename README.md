@@ -16,9 +16,14 @@ copy khoa_api.env.mau khoa_api.env
 
 Kiểm tra: `test_loi.py`, `test_app.py`, `test_app_khung.py`, `eval.py`, `benchmark.py`, chạy bằng `.venv\Scripts\python -X utf8 <tên tệp>`.
 
-- `mau_phieu/`: mẫu phiếu trống tải từ https://hsba.kcb.vn/catalog?mode=papers (29/12/2026)
-  - 8 phiếu do nhóm tự chọn (PK-04, PK-01, HC-02, PK-07, DD-03, CD-02, CS-02, TD-01), chưa phải danh sách chính thức của đề
-- `ca/`: 10 ca bệnh mô phỏng kèm đáp án: 8 ca có lỗi cài sẵn, 2 ca (09, 10) không có lỗi. AI soạn, **chưa có người chuyên môn duyệt**;
+- `mau_phieu/`: 8 mẫu trống ban hành kèm **Thông tư 32/2023/TT-BYT** ngày 31/12/2023 của Bộ Y tế, cắt nguyên trang từ
+  Phụ lục XXVIII (01/BV1 Bệnh án Nội khoa) và Phụ lục XXIX (39, 29, 40, 44, 16, 38, 36/BV2)
+  - Nguồn tải (30/12/2026): bản PDF đăng ở https://benhvienbacha.vn (hai phụ lục). Chưa tìm được bản trên Công báo
+  - Mã ghi theo danh mục đầu phụ lục; trên trang mẫu có chỗ in khác kiểu (vd `29/BV-02`, `39/BV1`)
+  - Thông tư 25/2026/TT-BYT (sửa Thông tư 32) chỉ thay mẫu ở Phụ lục XXIV và bỏ Phụ lục XXVI, không đụng tới hai phụ lục trên
+  - 8 mẫu do nhóm tự chọn, chưa phải danh sách chính thức của đề. Chỉ 01/BV1 là mẫu riêng của Nội khoa, còn lại dùng chung
+  - Ca mẫu chỉ điền các ô cần cho demo, không đủ mọi ô của mẫu. Phần bệnh sử, tiền sử của 01/BV1 trùng với 29/BV2 nên không chép lại
+- `ca/`: 10 ca bệnh mô phỏng (tên, địa chỉ, thân nhân đều bịa) kèm đáp án: 8 ca có lỗi cài sẵn, 2 ca (09, 10) không có lỗi. AI soạn, **chưa có người chuyên môn duyệt**;
   duyệt xong thì điền tên vào ô `duyet`
 - `tao_ca.py`: dùng AI soạn thêm ca, code cài lỗi vào để biết chắc đáp án
 - `loi.py`: trích dữ kiện, kiểm tra câu gốc, so khớp giữa các phiếu

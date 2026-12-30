@@ -1,0 +1,140 @@
+[
+ {
+  "nhom": "Lý do vào viện",
+  "noi_dung": "Khó thở.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Khó thở."
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Không",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh sử",
+  "noi_dung": "Ho khạc đàm trắng, khó thở tăng dần, thở khò khè, nhập viện cấp cứu.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Quá trình bệnh lý",
+    "trich": "Bệnh khởi phát cách nhập viện 3 ngày với triệu chứng ho khạc đàm trắng và khó thở tăng dần. Sáng nay khó thở nhiều, thở khò khè, nhập viện cấp cứu."
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "Bệnh phổi tắc nghẽn mạn tính 5 năm, Tăng huyết áp 7 năm.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "Bệnh phổi tắc nghẽn mạn tính 5 năm đang uống salmeterol 50mcg và tiotropium 18mcg. Tăng huyết áp 7 năm đang uống amlodipine 5mg."
+   }
+  ]
+ },
+ {
+  "nhom": "Thuốc đang dùng",
+  "noi_dung": "salmeterol 50mcg, tiotropium 18mcg, amlodipine 5mg.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "Bệnh phổi tắc nghẽn mạn tính 5 năm đang uống salmeterol 50mcg và tiotropium 18mcg. Tăng huyết áp 7 năm đang uống amlodipine 5mg."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Tỉnh táo, phổi rít và ran ẩm hai bên, cơn đau thắt lưng âm sỉ, điểm đau 2/10.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Toàn thân",
+    "trich": "Tỉnh táo, tiếp xúc tốt. Da niêm hồng. Không phù. Tuyến giáp không lớn."
+   },
+   {
+    "phieu": "29/BV2",
+    "muc": "Các bộ phận",
+    "trich": "Phổi rít và ran ẩm hai bên. Tim đều, T1 T2 rõ, không nghe âm thổi. Bụng mềm, không đau. Cơn đau thắt lưng âm ỉ."
+   },
+   {
+    "phieu": "44/BV2",
+    "muc": "Đau",
+    "trich": "Điểm đau 2/10."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Bạch cầu 12,5 G/L, Neutrophil 80%, X quang phổi có hình ảnh khí phế thũng và tăng đậm hai rốn phổi, Ure 7,5 mmol/L, Creatinin 95 umol/L, Glucose 5,6 mmol/L.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tóm tắt kết quả lâm sàng",
+    "trich": "Bạch cầu 12,5 G/L. Neutrophil 80%. X quang phổi có hình ảnh khí phế thũng và tăng đậm hai rốn phổi."
+   },
+   {
+    "phieu": "16/BV2",
+    "muc": "Kết quả xét nghiệm",
+    "trich": "Ure 7,5 mmol/L. Creatinin 95 umol/L. Glucose 5,6 mmol/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Thở oxy 2 lít/phút, Khí dung ventolin 2,5mg kết hợp atrovent 0,25mg, X quang phổi thẳng, Công thức máu, sinh hóa máu, khí máu động mạch, Methylprednisolone 40mg 1 ống tĩnh mạch mỗi ngày, Salbutamol 2,5mg 1 ống khí dung qua mặt nạ mỗi 6 giờ, Azithromycin 500mg 1 viên uống mỗi ngày.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Đã xử lý",
+    "trich": "Xử trí cắt cơn khó thở cấp, bù dịch và theo dõi sát sinh hiệu. Thở oxy 2 lít/phút. Khí dung ventolin 2,5mg kết hợp atrovent 0,25mg."
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Các xét nghiệm cận lâm sàng cần làm",
+    "trich": "X quang phổi thẳng."
+   },
+   {
+    "phieu": "16/BV2",
+    "muc": "Yêu cầu xét nghiệm",
+    "trich": "Công thức máu, sinh hóa máu, khí máu động mạch."
+   },
+   {
+    "phieu": "36/BV2",
+    "muc": "Chỉ định",
+    "trich": "Methylprednisolone 40mg 1 ống tĩnh mạch mỗi ngày. Salbutamol 2,5mg 1 ống khí dung qua mặt nạ mỗi 6 giờ. Azithromycin 500mg 1 viên uống mỗi ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Chăm sóc",
+  "noi_dung": "Thực hiện y lệnh thuốc, theo dõi mạch huyết áp SpO2 mỗi 4 giờ, vỗ rung long đàm.",
+  "mo_hinh": "gemini-3.5-flash-lite",
+  "nguon": [
+   {
+    "phieu": "38/BV2",
+    "muc": "Can thiệp điều dưỡng",
+    "trich": "Thực hiện y lệnh thuốc, theo dõi mạch huyết áp SpO2 mỗi 4 giờ, vỗ rung long đàm."
+   }
+  ]
+ }
+]

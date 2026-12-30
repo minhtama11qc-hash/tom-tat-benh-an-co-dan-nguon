@@ -1,10 +1,10 @@
 {
   "ten": "Ca 5 – Nữ 35 tuổi, tiêu chảy cấp",
-  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án; đã chuyển sang mẫu Thông tư 32/2023/TT-BYT",
   "duyet": "",
   "phieu": {
-    "PK-04": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+    "39/BV2": {
+      "Họ và tên": "HOÀNG THỊ MAI",
       "Tuổi": "35",
       "Giới tính": "Nữ",
       "Lý do vào viện": "Đau bụng và tiêu chảy.",
@@ -13,78 +13,84 @@
       "Huyết áp": "130/80",
       "Nhịp thở": "22",
       "SpO2": "97",
+      "BMI": "21.5",
+      "Thang điểm Glasgow": "",
+      "Nguy cơ té ngã": "",
+      "Trạng thái tinh thần": "",
       "Dị ứng": "Có: tôm (nổi mẩn)",
-      "Toàn thân, các cơ quan": "Tiếp nhận bệnh nhân trong tình trạng tỉnh, mạch nhanh, sốt nhẹ.",
       "Kết quả phân loại mức độ cấp cứu": ""
     },
-    "PK-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+    "29/BV2": {
+      "Họ và tên": "HOÀNG THỊ MAI",
       "Tuổi": "35",
       "Giới tính": "Nữ",
+      "Nghề nghiệp": "",
       "Khoa": "Nội tổng hợp",
-      "Dị ứng": "Có: tôm (nổi mẩn)",
+      "Lý do vào viện": "Đau bụng và tiêu chảy.",
+      "Quá trình bệnh lý": "Bệnh khởi phát 2 ngày nay với triệu chứng đau âm ỉ vùng quanh rốn, kèm tiêu chảy phân lỏng toàn nước khoảng 6 lần mỗi ngày, sốt nhẹ 38,2 độ C. Tự uống thuốc ở nhà không đỡ, vào viện.",
+      "Tiền sử bản thân": "Tăng huyết áp 5 năm đang uống losartan 50mg mỗi ngày.",
+      "Tiền sử gia đình": "Không ai mắc bệnh lý tương tự.",
+      "Toàn thân": "Tiếp nhận bệnh nhân trong tình trạng tỉnh, mạch nhanh, sốt nhẹ. Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù. Mạch đều, rõ.",
       "Mạch": "88",
       "Nhiệt độ": "37",
       "Huyết áp": "120/80",
       "Nhịp thở": "20",
       "Cân nặng (kg)": "55",
-      "Chiều cao (cm)": "160",
+      "Các bộ phận": "Tim đều, T1, T2 rõ. Phổi không rên. Bụng mềm, ấn đau tức vùng thượng vị và quanh rốn. Gan lách không sờ thấy. Chạm thận âm tính.",
+      "Tóm tắt kết quả lâm sàng": "Công thức máu có bạch cầu 12,5 G/L, neutrophil 75%. Sinh hóa có ure 5,2 mmol/L, creatinin 78 micromol/L, natri 138 mmol/L, kali 4,1 mmol/L, clo 100 mmol/L.",
       "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
-      "Lý do vào viện": "Đau bụng và tiêu chảy.",
-      "Quá trình bệnh lý": "Bệnh khởi phát 2 ngày nay với triệu chứng đau âm ỉ vùng quanh rốn, kèm tiêu chảy phân lỏng toàn nước khoảng 6 lần mỗi ngày, sốt nhẹ 38,2 độ C. Tự uống thuốc ở nhà không đỡ, vào viện.",
-      "Tiền sử bản thân": "Tăng huyết áp 5 năm đang uống losartan 50mg mỗi ngày.",
-      "Tiền sử gia đình": "Không ai mắc bệnh lý tương tự.",
-      "Toàn thân": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù. Mạch đều, rõ.",
-      "Các cơ quan": "Tim đều, T1, T2 rõ. Phổi không rên. Bụng mềm, ấn đau tức vùng thượng vị và quanh rốn. Gan lách không sờ thấy. Chạm thận âm tính.",
-      "Cận lâm sàng": "Công thức máu có bạch cầu 12,5 G/L, neutrophil 75%. Sinh hóa có ure 5,2 mmol/L, creatinin 78 micromol/L, natri 138 mmol/L, kali 4,1 mmol/L, clo 100 mmol/L.",
       "Đã xử lý": "Truyền dịch natri clorua 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ nhanh, uống oresol bù nước."
     },
-    "HC-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+    "40/BV2": {
+      "Họ và tên": "HOÀNG THỊ MAI",
       "Tuổi": "35",
       "Giới tính": "Nữ",
       "Khoa": "Nội tổng hợp",
-      "Địa chỉ": "(mô phỏng)",
+      "Địa chỉ": "Số 5 đường Ví Dụ, phường Mô Phỏng",
+      "Thân nhân cần báo tin": "Chồng: Vũ Văn Sơn, 0000 000 005 (số giả)",
       "Thẻ BHYT": "Có",
       "Giấy chuyển viện": "Không"
     },
-    "PK-07": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+    "44/BV2": {
+      "Họ và tên": "HOÀNG THỊ MAI",
       "Tuổi": "53",
       "Giới tính": "Nữ",
-      "Phòng": "309",
-      "Giường": "04",
+      "Chuyển từ": "Khoa Cấp cứu",
+      "Khoa": "Nội tổng hợp",
       "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
+      "Đau": "Đau bụng mức độ vừa, điểm số 4 trên thang điểm VAS.",
+      "Nguy cơ té ngã": "",
       "Dị ứng": "Có: tôm (nổi mẩn)",
-      "Đánh giá đau": "Đau bụng mức độ vừa, điểm số 4 trên thang điểm VAS.",
+      "Liều thở oxy": "",
+      "Dinh dưỡng": ""
+    },
+    "01/BV1": {
+      "Họ và tên": "HOÀNG THỊ MAI",
+      "Tuổi": "35",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Giường": "",
+      "Dị ứng": "Có: tôm (nổi mẩn)",
+      "Cân nặng (kg)": "55",
       "Hô hấp": "Rì rào phế nang rõ, không rên ẩm, không rên nổ.",
       "Tiêu hóa": "Bụng mềm, ấn đau quanh rốn, nhu động ruột 8 lần mỗi phút.",
-      "Tiết niệu": "Hố thắt lưng hai bên không đầy, tiểu buốt nhẹ."
+      "Thận - Tiết niệu - Sinh dục": "Hố thắt lưng hai bên không đầy, tiểu buốt nhẹ.",
+      "Các xét nghiệm cận lâm sàng cần làm": "",
+      "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)"
     },
-    "DD-03": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+    "16/BV2": {
+      "Họ và tên": "HOÀNG THỊ MAI",
       "Tuổi": "35",
       "Giới tính": "Nữ",
       "Khoa": "Nội tổng hợp",
       "Phòng": "",
       "Giường": "",
-      "Chẩn đoán": "",
-      "Cân nặng (kg)": "55",
-      "Chiều cao (cm)": "160",
-      "BMI < 20,5": "Không"
-    },
-    "CD-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
-      "Giới tính": "Nữ",
-      "Khoa": "Nội tổng hợp",
-      "Phòng": "",
-      "Giường": "",
       "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
-      "Nội dung chỉ định": "Tổng phân tích tế bào máu, sinh hóa máu ure creatinin điện giải đồ, tổng phân tích nước tiểu.",
+      "Yêu cầu xét nghiệm": "Tổng phân tích tế bào máu, sinh hóa máu ure creatinin điện giải đồ, tổng phân tích nước tiểu.",
       "Kết quả xét nghiệm": "Đường huyết bất kỳ 5,6 mmol/L. AST 22 UI/L. ALT 25 UI/L."
     },
-    "CS-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+    "38/BV2": {
+      "Họ và tên": "HOÀNG THỊ MAI",
       "Tuổi": "35",
       "Giới tính": "Nữ",
       "Khoa": "Nội tổng hợp",
@@ -97,16 +103,18 @@
       "Huyết áp": "120/70",
       "Nhịp thở": "18",
       "SpO2": "99",
+      "BMI": "21.5",
       "Can thiệp điều dưỡng": "Theo dõi sát sinh hiệu, hướng dẫn chế độ ăn lỏng, thực hiện y lệnh truyền dịch."
     },
-    "TD-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG E",
+    "36/BV2": {
+      "Họ và tên": "HOÀNG THỊ MAI",
       "Tuổi": "35",
       "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
       "Phòng": "309",
       "Giường": "04",
       "Chẩn đoán": "Viêm dạ dày ruột nhiễm khuẩn (A09.0)",
-      "Diễn biến": "09:00: Bệnh nhân đỡ đau bụng, còn đi cầu phân lỏng 1 lần, không sốt, tiếp tục theo dõi điều trị.",
+      "Diễn biến bệnh": "09:00: Bệnh nhân đỡ đau bụng, còn đi cầu phân lỏng 1 lần, không sốt, tiếp tục theo dõi điều trị.",
       "Chỉ định": "Paracetamol 500mg uống khi sốt. Esomeprazol 40mg tiêm tĩnh mạch 1 lọ mỗi ngày. Levofloxacin 500mg truyền tĩnh mạch 1 chai mỗi ngày. Oresol 1 gói pha uống khi khát."
     }
   },

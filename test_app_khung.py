@@ -53,11 +53,9 @@ for _ in range(3):
     if co(at, "Dị ứng: các phiếu"):
         nut(at, "**Có: penicillin").click().run()
     elif co(at, "Cân nặng (kg): các phiếu"):
-        nut(at, "**52**").click().run()  # 52 kg -> ô BMI sai, phải hỏi
+        nut(at, "**62**").click().run()
     else:
         nut(at, "Cần bác sĩ xem lại").click().run()
-assert not at.exception and con(at) == 1 and co(at, "Ô BMI không khớp")
-nut(at, "Sửa thành “Có”").click().run()
 assert not at.exception and con(at) == 0 and not tai(at).proto.disabled
 assert "Cần bác sĩ xem lại thuốc" in nut(at, "Amoxicillin").label
 assert nut(at, "Tăng huyết áp (THA) 10 năm")
@@ -160,7 +158,7 @@ def gia(phieu, goi_moi=False):
     if len(goi) == 1:
         raise loi.LoiAI("hết hạn mức (mã 429)")
     return [{"mo_hinh": "m", "nhom": "Điều trị", "noi_dung": "Cấy đờm", "nguon": [
-        {"phieu": "TD-01", "muc": "Chỉ định", "trich": "Cấy đờm"}]}]
+        {"phieu": "36/BV2", "muc": "Chỉ định", "trich": "Cấy đờm"}]}]
 
 
 loi.cau_hinh_ai, loi.trich_ai = lambda: ("Giả", "x", "http://x", ["mo-hinh"]), gia
@@ -175,9 +173,9 @@ def y(nhom, dong, *nguon):
 
 
 loi.trich_ai = lambda phieu, goi_moi=False: [
-    y("Thuốc đang dùng", "paracetamol 500mg, amlodipin 5mg/ngày", ("PK-01", "Quá trình bệnh lý", "paracetamol 500mg"),
-      ("PK-01", "Tiền sử bản thân", "amlodipin 5mg/ngày")),
-    y("Điều trị", "Paracetamol 1g truyền tĩnh mạch", ("PK-01", "Đã xử lý", "Paracetamol 1g truyền tĩnh mạch"))]
+    y("Thuốc đang dùng", "paracetamol 500mg, amlodipin 5mg/ngày", ("29/BV2", "Quá trình bệnh lý", "paracetamol 500mg"),
+      ("29/BV2", "Tiền sử bản thân", "amlodipin 5mg/ngày")),
+    y("Điều trị", "Paracetamol 1g truyền tĩnh mạch", ("29/BV2", "Đã xử lý", "Paracetamol 1g truyền tĩnh mạch"))]
 at = mo_app()
 nhan = [b.label for b in at.button if "5mg" in b.label or "500mg" in b.label]
 assert not at.exception and nhan == ["• Amlodipin 5mg/ngày", "• Trước vào viện: paracetamol 500mg"], nhan

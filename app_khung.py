@@ -14,13 +14,13 @@ import streamlit as st
 import loi
 
 GOC = Path(__file__).parent
-TEN = {"PK-04": "Phiếu cấp cứu", "HC-02": "Giấy nhập viện", "CD-02": "Phiếu xét nghiệm",
-       "PK-01": "Phiếu khám vào viện", "PK-07": "Phiếu điều dưỡng", "DD-03": "Phiếu dinh dưỡng",
-       "CS-02": "Phiếu chăm sóc", "TD-01": "Phiếu điều trị"}
+TEN = {"39/BV2": "Phiếu cấp cứu", "29/BV2": "Phiếu khám vào viện", "40/BV2": "Giấy nhập viện",
+       "44/BV2": "Phiếu bàn giao", "01/BV1": "Bệnh án Nội khoa", "16/BV2": "Phiếu xét nghiệm",
+       "38/BV2": "Phiếu chăm sóc", "36/BV2": "Phiếu điều trị"}
 SINH_HIEU = {"Mạch": "Mạch (lần/phút)", "Nhiệt độ": "Nhiệt độ (°C)", "Huyết áp": "Huyết áp (mmHg)",
              "Nhịp thở": "Nhịp thở (lần/phút)", "SpO2": "SpO2, oxy trong máu (%)"}
-LUC_DO = {"PK-04": "Cấp cứu", "PK-01": "Vào viện", "CS-02": "Theo dõi"}
-O_SO = ["Tuổi", "Cân nặng (kg)", "Chiều cao (cm)", *loi.KHOANG]
+LUC_DO = {"39/BV2": "Cấp cứu", "29/BV2": "Vào viện", "38/BV2": "Theo dõi"}
+O_SO = ["Tuổi", "Cân nặng (kg)", "BMI", *loi.KHOANG]
 VIET_DU = {"THA": "tăng huyết áp (THA)", "ĐTĐ": "đái tháo đường (ĐTĐ)", "BC": "Bạch cầu (BC)"}
 THUOC = "Thuốc trùng nhóm dị ứng"
 
@@ -104,9 +104,6 @@ def doi_chieu(g, k):
     # Cảnh báo thuốc luôn tính trên phiếu GỐC: chọn "không dị ứng" không làm nó tự biến mất.
     thuoc = [c for c in loi.canh_bao(g) if c["loai"] == THUOC]
     khac = [c for c in loi.canh_bao(p) if c["loai"] != THUOC]
-    # BMI tính từ cân nặng, chiều cao: chỉ hỏi khi hai số này đã thống nhất
-    if any(c["loai"] in ("Cân nặng không khớp", "Chiều cao không khớp") for c in khac):
-        khac = [c for c in khac if c["loai"] != "BMI không khớp"]
     return p, thuoc, khac + [c for c in thuoc if c["mo_ta"] not in da_xem]
 
 
@@ -246,16 +243,6 @@ def viec_thuoc(c, k):
                 st.rerun()
 
 
-def viec_bmi(c, k):
-    ma, muc = c["nguon"][0]
-    o, dung = phieu[ma], "Không" if loi.chuan(phieu[ma][muc]) == "có" else "Có"
-    st.markdown("**Ô BMI không khớp với cân nặng, chiều cao**")
-    st.markdown(f"{TEN[ma]} ghi **{o['Cân nặng (kg)']} kg**, **{o['Chiều cao (cm)']} cm**, "
-                f"tính ra BMI **{c['mo_ta'].split()[-1].replace('.', ',')}**. "
-                f"Nhưng ô “{muc}” đang chọn **{o[muc]}**.")
-    st.button(f"Sửa thành “{dung}”", key=f"s_{k}", type="primary", on_click=dat_sua, args=(ma, muc, dung), width="stretch")
-
-
 def viec_go_nham(c, k):
     ma, muc = c["nguon"][0]
     st.markdown(f"**{muc} ghi “{phieu[ma][muc]}”, có thể gõ nhầm**")
@@ -290,8 +277,6 @@ def ve_kiem():
         c, k = con[0], ma_viec(con[0])
         if c["loai"] == THUOC:
             viec_thuoc(c, k)
-        elif c["loai"] == "BMI không khớp":
-            viec_bmi(c, k)
         elif c["loai"].endswith("bất thường"):
             viec_go_nham(c, k)
         else:
@@ -672,6 +657,7 @@ table.phieu td {{vertical-align:top}} table.phieu td.o {{width:32%; opacity:.72}
 [class*="st-key-phieu_"] {{border-radius:12px; overflow:hidden; background:{the}}}
 """
 for ma, (_, mau, *_) in zip(goc, [*KHUNG.values(), (0, "#c3e6e8")]):
+    ma = ma.replace("/", "-")  # Streamlit đổi "/" trong key thành "-"
     css += f".st-key-phieu_{ma} {{border:1.5px solid {mau}}} .st-key-nhan_phieu_{ma} {{background:{mau}}}\n"
 for ma, (_, mau, _) in KHUNG.items():
     css += f".st-key-khung_{ma} {{border:1.5px solid {mau}}} .st-key-nhan_{ma} {{background:{mau}}}\n"
@@ -796,15 +782,15 @@ def mot_nguoi(ten, ca_):
         v = list(dict.fromkeys(o[muc] for o in p.values() if o.get(muc, "").strip()))
         return v[0] if len(v) == 1 else " / ".join(v)
 
-    nghi = {c["nguon"][0][1] for c in viec if c["loai"].endswith("bất thường") and c["nguon"][0][0] == "CS-02"}
-    so_do = [f":red[{t} {p['CS-02'][m]} ⚠]" if m in nghi else f"{t} {p['CS-02'][m]}" for m, t in
-             (("Huyết áp", "HA"), ("Mạch", "Mạch"), ("SpO2", "SpO2"), ("Nhiệt độ", "Nhiệt độ")) if p["CS-02"].get(m, "").strip()]
-    ts = p["PK-01"].get("Tiền sử bản thân", "")
+    nghi = {c["nguon"][0][1] for c in viec if c["loai"].endswith("bất thường") and c["nguon"][0][0] == "38/BV2"}
+    so_do = [f":red[{t} {p['38/BV2'][m]} ⚠]" if m in nghi else f"{t} {p['38/BV2'][m]}" for m, t in
+             (("Huyết áp", "HA"), ("Mạch", "Mạch"), ("SpO2", "SpO2"), ("Nhiệt độ", "Nhiệt độ")) if p["38/BV2"].get(m, "").strip()]
+    ts = p["29/BV2"].get("Tiền sử bản thân", "")
     thuoc = [x for x in dict.fromkeys(re.findall(r"(?<!\w)[a-z]{6,}(?!\w)", ts.casefold()))]
-    return {"ca": ten, "ten": lay("Họ và tên").title().replace("Người Bệnh Mô Phỏng", "Người bệnh mô phỏng"), "tuoi": lay("Tuổi"),
+    return {"ca": ten, "ten": lay("Họ và tên").title(), "tuoi": lay("Tuổi"),
             "phong": lay("Phòng"), "chan_doan": re.sub(r"\s*\([A-Z]\d.*?\)", "", lay("Chẩn đoán")), "so_do": so_do, "thuoc": thuoc,
             "viec": viec, "cao": any(c["muc_do"] == "Cao" for c in viec), "phieu": p,
-            "dien_bien": p["TD-01"].get("Diễn biến", "")}
+            "dien_bien": p["36/BV2"].get("Diễn biến bệnh", "")}
 
 
 def bang_nguoi(ds, k):
@@ -865,8 +851,8 @@ def trang_thuoc(ds):
             with st.container(key=f"dong_thuoc_{n['ca'].split()[1]}"):
                 c = st.columns(rong)
                 c[0].button(n["ten"], key=f"mo_thuoc_{n['ca']}", type="tertiary", on_click=mo_ho_so, args=(n["ca"],))
-                c[1].markdown(n["phieu"]["PK-01"].get("Tiền sử bản thân") or "chưa ghi")
-                c[2].markdown(n["phieu"]["TD-01"].get("Chỉ định") or "chưa ghi")
+                c[1].markdown(n["phieu"]["29/BV2"].get("Tiền sử bản thân") or "chưa ghi")
+                c[2].markdown(n["phieu"]["36/BV2"].get("Chỉ định") or "chưa ghi")
                 g = tat_ca[n["ca"]]["phieu"]
                 xem = S.get(f"thuoc_{khoa_ca(g)}", {})
                 luu_y = [x for x in loi.canh_bao(g) if x["loai"] == THUOC]
@@ -881,9 +867,7 @@ def trang_bao_cao(ds):
         con_lai = {c["loai"] for c in n["viec"]}
         for c in loi.canh_bao(g):
             dong.append({"Người bệnh": n["ten"], "Loại": c["loai"], "Mức": c["muc_do"], "Chi tiết": c["mo_ta"][:1].upper() + c["mo_ta"][1:],
-                         "Trạng thái": "Chưa xem" if c["loai"] in con_lai else
-                         "Chờ thống nhất cân nặng, chiều cao" if c["loai"] == "BMI không khớp" and con_lai & {"Cân nặng không khớp", "Chiều cao không khớp"}
-                         else "Đã xem"})
+                         "Trạng thái": "Chưa xem" if c["loai"] in con_lai else "Đã xem"})
     st.dataframe(dong, hide_index=True, width="stretch", height=min(38 * (len(dong) + 1), 560),
                  column_config={"Chi tiết": st.column_config.TextColumn(width="large")})
 
@@ -913,7 +897,7 @@ if S.trang_lon in MENU["Cả khoa"]:
         tim = loi.chuan(S.get("tim", ""))
         if tim:
             thay = [n for n in nguoi if tim in loi.chuan(" ".join([n["ten"], n["chan_doan"], n["tuoi"], *n["thuoc"],
-                                                                  n["phieu"]["TD-01"].get("Chỉ định", "")]))]
+                                                                  n["phieu"]["36/BV2"].get("Chỉ định", "")]))]
             st.markdown(f"### Tìm thấy {len(thay)} người bệnh")
             bang_nguoi(thay, "tim")
         elif S.trang_lon == "Bệnh nhân":
@@ -945,7 +929,7 @@ with dau_trang:
                 giai_thich()
             st.selectbox("Người bệnh", list(ds_ca), key="ca", on_change=ve_dau, label_visibility="collapsed", width=330)
     st.container(key="nguoi_benh").markdown(
-        f"**{hien('Họ và tên')}** <span class='the_ma'>{ca['ten'].split(' – ')[0]}</span> · {hien('Giới tính')} · {hien('Tuổi')} tuổi · Phòng {hien('Phòng')} · "
+        f"**{hien('Họ và tên')}** <span class='the_ma'>{ca['ten'].split(' – ')[0]}</span> <span class='the_ma'>Dữ liệu giả</span> · {hien('Giới tính')} · {hien('Tuổi')} tuổi · Phòng {hien('Phòng')} · "
         f"Giường {hien('Giường')} · **Chẩn đoán:** {hien('Chẩn đoán')} · **Dị ứng:** {hien('Dị ứng')}", unsafe_allow_html=True)
 if not dung_ai:
     with st.container(horizontal=True, vertical_alignment="center"):

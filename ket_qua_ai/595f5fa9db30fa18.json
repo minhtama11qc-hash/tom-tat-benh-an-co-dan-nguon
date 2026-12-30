@@ -1,0 +1,262 @@
+[
+ {
+  "nhom": "Lý do vào viện",
+  "noi_dung": "Sưng nóng đỏ đau cẳng chân phải 3 ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Sưng nóng đỏ đau cẳng chân phải 3 ngày."
+   },
+   {
+    "phieu": "29/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Sưng nóng đỏ đau cẳng chân phải 3 ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Dị ứng penicillin (phù môi năm 2015).",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Dị ứng",
+    "trich": "Có: penicillin (phù môi năm 2015)"
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Dị ứng",
+    "trich": "Có: penicillin (phù môi năm 2015)"
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Chưa ghi nhận dị ứng.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "38/BV2",
+    "muc": "Dị ứng",
+    "trich": "Chưa ghi nhận"
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh sử",
+  "noi_dung": "Khởi phát 3 ngày sưng nề, lan tỏa cẳng chân phải, sốt nhẹ 38,5 độ C, sưng đau tăng dần.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Quá trình bệnh lý",
+    "trich": "Bệnh nhân khởi phát bệnh 3 ngày nay với triệu chứng sưng nề, lan tỏa vùng cẳng chân phải, kèm sốt nhẹ 38,5 độ C. Tình trạng sưng đau tăng dần, lan rộng, giới hạn không rõ. Ở nhà chưa điều trị gì, nay vào viện."
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "Đái tháo đường type 2 5 năm, tăng huyết áp 4 năm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "Đái tháo đường type 2 cách đây 5 năm đang uống metformin 850mg 2 viên/ngày và tăng huyết áp 4 năm đang uống amlodipine 5mg 1 viên/ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "Tiền sử gia đình chưa ghi nhận bệnh lý di truyền.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử gia đình",
+    "trich": "Chưa ghi nhận bệnh lý di truyền."
+   }
+  ]
+ },
+ {
+  "nhom": "Thuốc đang dùng",
+  "noi_dung": "Metformin 850mg 2 viên/ngày, Amlodipine 5mg 1 viên/ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "Đái tháo đường type 2 cách đây 5 năm đang uống metformin 850mg 2 viên/ngày và tăng huyết áp 4 năm đang uống amlodipine 5mg 1 viên/ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Bệnh nhân tỉnh táo, thở đều, chi ấm, da niêm mạc hồng, không phù, hạch ngoại biên không sờ thấy.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Toàn thân",
+    "trich": "Bệnh nhân tỉnh, thở đều, chi ấm. Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù. Hạch ngoại biên không sờ thấy."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Tim đều, T1 T2 rõ, phổi không rên, bụng mềm, gan lách không sờ chạm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Các bộ phận",
+    "trich": "Tim đều, T1 T2 rõ. Phổi không rên. Bụng mềm, gan lách không sờ chạm."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Cẳng chân phải sưng đỏ lan rộng, ấn đau, nhiệt độ da ấm hơn bên trái.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Các bộ phận",
+    "trich": "Cẳng chân phải sưng đỏ lan rộng, ấn đau, nhiệt độ da vùng tổn thương ấm hơn bên trái."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Điểm đau VAS 5/10.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "44/BV2",
+    "muc": "Đau",
+    "trich": "Điểm đau VAS 5/10."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Rì thế phào êm dịu, không rên, bụng mềm không chướng, thận cụm không chạm, tiểu vàng trong.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Hô hấp",
+    "trich": "Rì thế phào êm dịu, không rên."
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Tiêu hóa",
+    "trich": "Bụng mềm, không chướng."
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Thận - Tiết niệu - Sinh dục",
+    "trich": "Thận cụm không chạm, tiểu vàng trong."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "09:00 bệnh nhân tỉnh, còn đau cẳng chân phải, giảm sưng nề nhiều, không sốt.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "36/BV2",
+    "muc": "Diễn biến bệnh",
+    "trich": "09:00 bệnh nhân tỉnh, còn đau cẳng chân phải, giảm sưng nề nhiều, không sốt."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Bạch cầu 14,5 G/L, Neutrophil 82%, Glucose máu 8,2 mmol/L.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tóm tắt kết quả lâm sàng",
+    "trich": "Bạch cầu 14,5 G/L, Neutrophil 82%. Glucose máu 8,2 mmol/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "X quang cẳng chân phải: mô mềm nề, không tổn thương xương.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tóm tắt kết quả lâm sàng",
+    "trich": "X quang cẳng chân phải: mô mềm cẳng chân phải nề, không thấy tổn thương xương."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Ure 5,4 mmol/L, Creatinin 76 umol/L, Natri 138 mmol/L.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Kết quả xét nghiệm",
+    "trich": "Ure 5,4 mmol/L. Creatinin 76 umol/L. Natri 138 mmol/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Truyền NaCl 0,9% 500ml 1 chai TM 20 giọt/phút, Tiêm TM ceftriaxone 2g 1 lọ.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Đã xử lý",
+    "trich": "Truyền dịch NaCl 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ 20 giọt/phút. Tiêm tĩnh mạch ceftriaxone 2g 1 lọ."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Chỉ định xét nghiệm công thức máu, đường huyết, ure, creatinin, điện giải đồ.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Yêu cầu xét nghiệm",
+    "trich": "Công thức máu, đường huyết, ure, creatinin, điện giải đồ."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Ceftriaxone 2g 1 lọ tiêm TM 1 lần/ngày, Paracetamol 500mg 1 viên uống khi đau, Ampicillin/sulbactam 1,5g tiêm TM mỗi 6h.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "36/BV2",
+    "muc": "Chỉ định",
+    "trich": "Ceftriaxone 2g 1 lọ tiêm tĩnh mạch 1 lần/ngày. Paracetamol 500mg 1 viên uống khi đau. Ampicillin/sulbactam 1,5g tiêm tĩnh mạch mỗi 6 giờ."
+   }
+  ]
+ },
+ {
+  "nhom": "Chăm sóc",
+  "noi_dung": "Theo dõi sinh hiệu mỗi 4 giờ, thực hiện y lệnh thuốc, chăm sóc vết thương cẳng chân phải hàng ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "38/BV2",
+    "muc": "Can thiệp điều dưỡng",
+    "trich": "Theo dõi sinh hiệu mỗi 4 giờ. Thực hiện y lệnh thuốc đầy đủ. Chăm sóc vết thương vùng cẳng chân phải hàng ngày."
+   }
+  ]
+ }
+]

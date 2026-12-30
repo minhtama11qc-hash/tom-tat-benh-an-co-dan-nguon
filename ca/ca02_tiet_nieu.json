@@ -1,10 +1,10 @@
 {
   "ten": "Ca 2 – Nữ 45 tuổi, nhiễm khuẩn tiết niệu",
-  "nguon": "AI soạn trong lúc làm demo",
+  "nguon": "AI soạn trong lúc làm demo; đã chuyển sang mẫu Thông tư 32/2023/TT-BYT",
   "duyet": "",
   "phieu": {
-    "PK-04": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG B",
+    "39/BV2": {
+      "Họ và tên": "TRẦN THỊ HẠNH",
       "Tuổi": "45",
       "Giới tính": "Nữ",
       "Lý do vào viện": "Sốt, tiểu buốt",
@@ -13,83 +13,188 @@
       "Huyết áp": "122/74",
       "Nhịp thở": "20",
       "SpO2": "98",
+      "BMI": "24.1",
+      "Thang điểm Glasgow": "15",
       "Nguy cơ té ngã": "Không",
       "Trạng thái tinh thần": "Bình thường",
       "Dị ứng": "Có: hải sản",
-      "Toàn thân, các cơ quan": "Glasgow 15 điểm. Da ấm.",
       "Kết quả phân loại mức độ cấp cứu": ""
     },
-    "PK-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG B", "Tuổi": "45", "Giới tính": "Nữ", "Nghề nghiệp": "", "Khoa": "Nội tổng hợp",
+    "29/BV2": {
+      "Họ và tên": "TRẦN THỊ HẠNH",
+      "Tuổi": "45",
+      "Giới tính": "Nữ",
+      "Nghề nghiệp": "",
+      "Khoa": "Nội tổng hợp",
       "Lý do vào viện": "Sốt, tiểu buốt",
       "Quá trình bệnh lý": "2 ngày nay tiểu buốt, tiểu rắt. Từ tối qua sốt 38,8 độ kèm đau hông lưng trái. Chưa dùng kháng sinh.",
-      "Dị ứng": "Có: hải sản (ngứa)",
       "Tiền sử bản thân": "ĐTĐ type 2 3 năm, đang uống metformin 500mg x 2 lần/ngày. Không có tiền sử phẫu thuật.",
       "Tiền sử gia đình": "Mẹ bị ĐTĐ type 2",
-      "Toàn thân": "Tỉnh, vẻ mệt mỏi.",
-      "Mạch": "96", "Nhiệt độ": "38.8", "Huyết áp": "120/70", "Nhịp thở": "20", "Cân nặng (kg)": "58", "Chiều cao (cm)": "155",
-      "Các cơ quan": "Ấn đau hông lưng trái. Phổi không ran.",
-      "Cận lâm sàng": "BC 13,8 G/L. Nước tiểu: bạch cầu 3+, nitrit dương tính. Glucose máu 12,4 mmol/L.",
+      "Toàn thân": "Da ấm. Tỉnh, vẻ mệt mỏi.",
+      "Mạch": "96",
+      "Nhiệt độ": "38.8",
+      "Huyết áp": "120/70",
+      "Nhịp thở": "20",
+      "Cân nặng (kg)": "58",
+      "Các bộ phận": "Ấn đau hông lưng trái. Phổi không ran.",
+      "Tóm tắt kết quả lâm sàng": "BC 13,8 G/L. Nước tiểu: bạch cầu 3+, nitrit dương tính. Glucose máu 12,4 mmol/L.",
       "Chẩn đoán": "Nhiễm khuẩn tiết niệu (N39.0)",
       "Đã xử lý": "Paracetamol 500mg uống lúc 09:00."
     },
-    "HC-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG B",
+    "40/BV2": {
+      "Họ và tên": "TRẦN THỊ HẠNH",
       "Tuổi": "45",
       "Giới tính": "Nữ",
       "Khoa": "Nội tổng hợp",
-      "Địa chỉ": "(mô phỏng)",
-      "Thân nhân cần báo tin": "Chồng",
+      "Địa chỉ": "Số 2 đường Ví Dụ, phường Mô Phỏng",
+      "Thân nhân cần báo tin": "Chồng: Phạm Văn Lộc, 0000 000 002 (số giả)",
       "Thẻ BHYT": "Có",
       "Giấy chuyển viện": "Không"
     },
-    "PK-07": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG B", "Tuổi": "54", "Giới tính": "Nữ", "Phòng": "", "Giường": "05",
+    "44/BV2": {
+      "Họ và tên": "TRẦN THỊ HẠNH",
+      "Tuổi": "54",
+      "Giới tính": "Nữ",
+      "Chuyển từ": "Khoa Cấp cứu",
+      "Khoa": "Nội tổng hợp",
       "Chẩn đoán": "Nhiễm khuẩn tiết niệu (N39.0)",
+      "Đau": "Có, 4 điểm, đau hông lưng trái",
+      "Nguy cơ té ngã": "Không",
       "Dị ứng": "Có: hải sản",
-      "Đánh giá đau": "Có, 4 điểm, đau hông lưng trái",
+      "Liều thở oxy": "",
+      "Dinh dưỡng": "Chế độ ăn tiểu đường."
+    },
+    "01/BV1": {
+      "Họ và tên": "TRẦN THỊ HẠNH",
+      "Tuổi": "45",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Giường": "",
+      "Dị ứng": "Có: hải sản (ngứa)",
+      "Cân nặng (kg)": "58",
       "Hô hấp": "Bình thường",
-      "Tiêu hóa": "Chế độ ăn tiểu đường.",
-      "Tiết niệu": "Tiểu buốt, tiểu nhiều lần.",
-      "Nguy cơ té ngã": "Không"
+      "Tiêu hóa": "",
+      "Thận - Tiết niệu - Sinh dục": "Tiểu buốt, tiểu nhiều lần.",
+      "Các xét nghiệm cận lâm sàng cần làm": "",
+      "Chẩn đoán": "Nhiễm khuẩn tiết niệu (N39.0)"
     },
-    "DD-03": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG B", "Tuổi": "45", "Giới tính": "Nữ", "Khoa": "Nội tổng hợp", "Phòng": "", "Giường": "05",
-      "Chẩn đoán": "Nhiễm khuẩn tiết niệu (N39.0)",
-      "Cân nặng (kg)": "58", "Chiều cao (cm)": "155", "BMI < 20,5": "Không",
-      "Sụt cân 3 tháng": "Không", "Ăn giảm 1 tuần": "Không"
-    },
-    "CD-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG B",
-      "Năm sinh": "1981",
+    "16/BV2": {
+      "Họ và tên": "TRẦN THỊ HẠNH",
+      "Tuổi": "45",
       "Giới tính": "Nữ",
       "Khoa": "Nội tổng hợp",
       "Phòng": "",
       "Giường": "",
       "Chẩn đoán": "Nhiễm khuẩn tiết niệu (N39.0)",
-      "Nội dung chỉ định": "Creatinin máu.",
+      "Yêu cầu xét nghiệm": "Creatinin máu.",
       "Kết quả xét nghiệm": "Creatinin 70 µmol/L."
     },
-    "CS-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG B", "Tuổi": "45", "Giới tính": "Nữ", "Khoa": "", "Phòng": "", "Giường": "05",
-      "Dị ứng": "Có: hải sản", "Chẩn đoán": "Nhiễm khuẩn tiết niệu (N39.0)",
-      "Mạch": "90", "Nhiệt độ": "385", "Huyết áp": "118/70", "Nhịp thở": "19", "SpO2": "98",
+    "38/BV2": {
+      "Họ và tên": "TRẦN THỊ HẠNH",
+      "Tuổi": "45",
+      "Giới tính": "Nữ",
+      "Khoa": "",
+      "Phòng": "",
+      "Giường": "05",
+      "Dị ứng": "Có: hải sản",
+      "Chẩn đoán": "Nhiễm khuẩn tiết niệu (N39.0)",
+      "Mạch": "90",
+      "Nhiệt độ": "385",
+      "Huyết áp": "118/70",
+      "Nhịp thở": "19",
+      "SpO2": "98",
+      "BMI": "24.1",
       "Can thiệp điều dưỡng": "Hướng dẫn uống nhiều nước, theo dõi nhiệt độ mỗi 4 giờ."
     },
-    "TD-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG B", "Tuổi": "45", "Giới tính": "Nữ", "Phòng": "", "Giường": "05",
+    "36/BV2": {
+      "Họ và tên": "TRẦN THỊ HẠNH",
+      "Tuổi": "45",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Phòng": "",
+      "Giường": "05",
       "Chẩn đoán": "Nhiễm khuẩn tiết niệu (N39.0)",
-      "Diễn biến": "10:00: Còn sốt 38,5 độ, đau hông lưng trái giảm nhẹ.",
+      "Diễn biến bệnh": "10:00: Còn sốt 38,5 độ, đau hông lưng trái giảm nhẹ.",
       "Chỉ định": "Ceftriaxon 2g truyền tĩnh mạch 1 lần/ngày. Cấy nước tiểu trước khi dùng kháng sinh. Đường huyết mao mạch 3 lần/ngày."
     }
   },
   "dap_an": {
     "y": [
-      ["Bệnh sử", ["2 ngày", "tiểu buốt"]], ["Bệnh sử", ["chưa dùng kháng sinh"]], ["Dị ứng", ["hải sản"]],
-      ["Tiền sử", ["ĐTĐ type 2", "3 năm"]], ["Thuốc đang dùng", ["metformin", "500mg"]],
-      ["Khám và diễn biến", ["hông lưng trái"]], ["Cận lâm sàng", ["nitrit"]], ["Cận lâm sàng", ["glucose", "12,4"]], ["Cận lâm sàng", ["creatinin", "70"]],
-      ["Điều trị", ["ceftriaxon"]], ["Điều trị", ["cấy nước tiểu"]]
+      [
+        "Bệnh sử",
+        [
+          "2 ngày",
+          "tiểu buốt"
+        ]
+      ],
+      [
+        "Bệnh sử",
+        [
+          "chưa dùng kháng sinh"
+        ]
+      ],
+      [
+        "Dị ứng",
+        [
+          "hải sản"
+        ]
+      ],
+      [
+        "Tiền sử",
+        [
+          "ĐTĐ type 2",
+          "3 năm"
+        ]
+      ],
+      [
+        "Thuốc đang dùng",
+        [
+          "metformin",
+          "500mg"
+        ]
+      ],
+      [
+        "Khám và diễn biến",
+        [
+          "hông lưng trái"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "nitrit"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "glucose",
+          "12,4"
+        ]
+      ],
+      [
+        "Cận lâm sàng",
+        [
+          "creatinin",
+          "70"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "ceftriaxon"
+        ]
+      ],
+      [
+        "Điều trị",
+        [
+          "cấy nước tiểu"
+        ]
+      ]
     ],
-    "canh_bao": ["Tuổi không khớp", "Nhiệt độ bất thường"]
+    "canh_bao": [
+      "Tuổi không khớp",
+      "Nhiệt độ bất thường"
+    ]
   }
 }

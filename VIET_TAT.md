@@ -35,14 +35,14 @@ App đọc thẳng bảng 1 để hiện nghĩa khi rê chuột vào một ý. T
 
 | Viết tắt | Đầy đủ |
 |---|---|
-| PK-04 | Phiếu nhận định, phân loại người bệnh tại khoa cấp cứu |
-| PK-01 | Phiếu khám bệnh vào viện |
-| HC-02 | Giấy cung cấp thông tin và cam kết chung về nhập viện nội trú |
-| PK-07 | Phiếu nhận định ban đầu người bệnh nội trú |
-| DD-03 | Phiếu sàng lọc và đánh giá dinh dưỡng người bệnh nội trú |
-| CD-02 | Phiếu xét nghiệm |
-| CS-02 | Phiếu theo dõi, chăm sóc cấp 2-3 |
-| TD-01 | Phiếu theo dõi điều trị |
+| 39/BV2 | Phiếu nhận định – phân loại người bệnh tại khoa cấp cứu |
+| 29/BV2 | Phiếu khám bệnh vào viện (chung) |
+| 40/BV2 | Giấy cung cấp thông tin và cam kết chung về nhập viện nội trú |
+| 44/BV2 | Phiếu bàn giao người bệnh chuyển khoa (dành cho điều dưỡng) |
+| 01/BV1 | Bệnh án Nội khoa |
+| 16/BV2 | Phiếu xét nghiệm (chung) |
+| 38/BV2 | Phiếu theo dõi và chăm sóc (cấp 2 – 3) |
+| 36/BV2 | Phiếu theo dõi điều trị |
 | BHYT | Bảo hiểm y tế |
 
 ## 5. Từ không viết tắt nhưng khó hiểu

@@ -10,15 +10,15 @@ import streamlit as st
 import loi
 
 GOC = Path(__file__).parent
-TEN = {"PK-04": "Phiếu cấp cứu", "HC-02": "Giấy nhập viện", "CD-02": "Phiếu xét nghiệm",
-       "PK-01": "Phiếu khám vào viện", "PK-07": "Phiếu điều dưỡng", "DD-03": "Phiếu dinh dưỡng",
-       "CS-02": "Phiếu chăm sóc", "TD-01": "Phiếu điều trị"}
+TEN = {"39/BV2": "Phiếu cấp cứu", "29/BV2": "Phiếu khám vào viện", "40/BV2": "Giấy nhập viện",
+       "44/BV2": "Phiếu bàn giao", "01/BV1": "Bệnh án Nội khoa", "16/BV2": "Phiếu xét nghiệm",
+       "38/BV2": "Phiếu chăm sóc", "36/BV2": "Phiếu điều trị"}
 KHOI = {"Vì sao vào viện": ["Lý do vào viện", "Bệnh sử"],
         "Bệnh sẵn có và thuốc đang dùng": ["Tiền sử", "Thuốc đang dùng"],
         "Khám và xét nghiệm": ["Khám và diễn biến", "Cận lâm sàng"],
         "Đang điều trị và chăm sóc": ["Điều trị", "Chăm sóc"]}
 SINH_HIEU = ["Mạch", "Nhiệt độ", "Huyết áp", "Nhịp thở", "SpO2"]
-O_SO = ["Tuổi", "Cân nặng (kg)", "Chiều cao (cm)", *loi.KHOANG]
+O_SO = ["Tuổi", "Cân nặng (kg)", "BMI", *loi.KHOANG]
 THUOC = "Thuốc trùng nhóm dị ứng"
 
 st.set_page_config(page_title="Tóm tắt bệnh án", page_icon="📋", layout="wide", initial_sidebar_state="collapsed")
@@ -74,9 +74,6 @@ for (ma_sua, muc), v in sua.items():
 # Cảnh báo thuốc luôn tính trên phiếu GỐC: chọn "không dị ứng" không làm nó tự biến mất.
 cb_thuoc = [c for c in loi.canh_bao(goc) if c["loai"] == THUOC]
 cb_khac = [c for c in loi.canh_bao(phieu) if c["loai"] != THUOC]
-# BMI tính từ cân nặng, chiều cao: chỉ hỏi khi hai số này đã thống nhất
-if any(c["loai"] in ("Cân nặng không khớp", "Chiều cao không khớp") for c in cb_khac):
-    cb_khac = [c for c in cb_khac if c["loai"] != "BMI không khớp"]
 con_thuoc = [c for c in cb_thuoc if c["mo_ta"] not in thuoc_da_xem]
 con = sorted(cb_khac + con_thuoc, key=lambda c: c["muc_do"] != "Cao")
 
@@ -190,10 +187,6 @@ for c in con:
                         if st.form_submit_button("Lưu") and ly_do.strip():
                             thuoc_da_xem[c["mo_ta"]] = f"Giữ thuốc, lý do: {ly_do.strip()}"
                             st.rerun()
-        elif c["loai"] == "BMI không khớp":
-            dung = "Không" if loi.chuan(phieu[ma0][muc]) == "có" else "Có"
-            trai.markdown(f"{dau} **{muc}** đang chọn “{phieu[ma0][muc]}”, tính ra {c['mo_ta'].split()[-1]}")
-            nut.button(f"Sửa thành “{dung}”", key=f"s_{k}", on_click=dat_sua, args=(ma0, muc, dung))
         elif c["loai"].endswith("bất thường"):
             trai.markdown(f"{dau} **{muc}** ghi “{phieu[ma0][muc]}”, có thể gõ nhầm")
             with nut:
@@ -237,8 +230,8 @@ for n, (ten, nhom) in enumerate(KHOI.items()):
             if (d["nhom"], loi.chuan(d["noi_dung"])) in da_hien:
                 continue
             da_hien.add((d["nhom"], loi.chuan(d["noi_dung"])))
-            chu = {"Đánh giá đau": "Đau: ", "Hô hấp": "Hô hấp: ",
-                   "Nội dung chỉ định": "Chỉ định xét nghiệm: "}.get(
+            chu = {"Đau": "Đau: ", "Hô hấp": "Hô hấp: ",
+                   "Dinh dưỡng": "Dinh dưỡng: ", "Yêu cầu xét nghiệm": "Chỉ định xét nghiệm: "}.get(
                 "" if dung_ai else d["nguon"][0]["muc"], "") + d["noi_dung"]
             if dau_thuoc(d):
                 chu += f" :red[{dau_thuoc(d)}]"

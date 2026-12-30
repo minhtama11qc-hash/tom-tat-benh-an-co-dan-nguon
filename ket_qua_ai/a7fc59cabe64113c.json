@@ -1,0 +1,231 @@
+[
+ {
+  "nhom": "Lý do vào viện",
+  "noi_dung": "Đau bụng và tiêu chảy.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Đau bụng và tiêu chảy."
+   },
+   {
+    "phieu": "29/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Đau bụng và tiêu chảy."
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh sử",
+  "noi_dung": "Bệnh khởi phát 2 ngày, đau âm ỉ quanh rốn, tiêu chảy phân lỏng toàn nước 6 lần/ngày, sốt nhẹ 38,2 độ C.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Quá trình bệnh lý",
+    "trich": "Bệnh khởi phát 2 ngày nay với triệu chứng đau âm ỉ vùng quanh rốn, kèm tiêu chảy phân lỏng toàn nước khoảng 6 lần mỗi ngày, sốt nhẹ 38,2 độ C. Tự uống thuốc ở nhà không đỡ, vào viện."
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Dị ứng tôm (nổi mẩn).",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Dị ứng",
+    "trich": "Có: tôm (nổi mẩn)"
+   },
+   {
+    "phieu": "44/BV2",
+    "muc": "Dị ứng",
+    "trich": "Có: tôm (nổi mẩn)"
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Dị ứng",
+    "trich": "Có: tôm (nổi mẩn)"
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "Tăng huyết áp 5 năm. Gia đình không ai mắc bệnh lý tương tự.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "Tăng huyết áp 5 năm"
+   },
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử gia đình",
+    "trich": "Không ai mắc bệnh lý tương tự."
+   }
+  ]
+ },
+ {
+  "nhom": "Thuốc đang dùng",
+  "noi_dung": "Uống losartan 50mg mỗi ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "đang uống losartan 50mg mỗi ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Tỉnh táo, tiếp xúc tốt, da niêm mạc hồng, không phù, mạch nhanh đều rõ, sốt nhẹ.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Toàn thân",
+    "trich": "Tiếp nhận bệnh nhân trong tình trạng tỉnh, mạch nhanh, sốt nhẹ. Bệnh nhân tỉnh táo, tiếp xúc tốt. Da niêm mạc hồng. Không phù. Mạch đều, rõ."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Tim đều T1 T2 rõ, phổi không rên, bụng mềm, ấn đau tức thượng vị và quanh rốn, gan lách không sờ thấy, chạm thận negative.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Các bộ phận",
+    "trich": "Tim đều, T1, T2 rõ. Phổi không rên. Bụng mềm, ấn đau tức vùng thượng vị và quanh rốn. Gan lách không sờ thấy. Chạm thận âm tính."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Đau bụng mức độ vừa, điểm VAS 4.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "44/BV2",
+    "muc": "Đau",
+    "trich": "Đau bụng mức độ vừa, điểm số 4 trên thang điểm VAS."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Rì rào phế nang rõ, không rên ẩm/nổ. Bụng mềm, ấn đau quanh rốn, nhu động ruột 8 lần/phút.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Hô hấp",
+    "trich": "Rì rào phế nang rõ, không rên ẩm, không rên nổ."
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Tiêu hóa",
+    "trich": "Bụng mềm, ấn đau quanh rốn, nhu động ruột 8 lần mỗi phút."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Hố thắt lưng hai bên không đầy, tiểu buốt nhẹ.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Thận - Tiết niệu - Sinh dục",
+    "trich": "Hố thắt lưng hai bên không đầy, tiểu buốt nhẹ."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "09:00: Đỡ đau bụng, còn đi cầu phân lỏng 1 lần, không sốt, tiếp tục theo dõi điều trị.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "36/BV2",
+    "muc": "Diễn biến bệnh",
+    "trich": "09:00: Bệnh nhân đỡ đau bụng, còn đi cầu phân lỏng 1 lần, không sốt, tiếp tục theo dõi điều trị."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Bạch cầu 12,5 G/L, neutrophil 75%. Ure 5,2 mmol/L, creatinin 78 micromol/L, Na 138, K 4,1, Cl 100 mmol/L.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tóm tắt kết quả lâm sàng",
+    "trich": "Công thức máu có bạch cầu 12,5 G/L, neutrophil 75%. Sinh hóa có ure 5,2 mmol/L, creatinin 78 micromol/L, natri 138 mmol/L, kali 4,1 mmol/L, clo 100 mmol/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Đường huyết bất kỳ 5,6 mmol/L. AST 22 UI/L. ALT 25 UI/L.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Kết quả xét nghiệm",
+    "trich": "Đường huyết bất kỳ 5,6 mmol/L. AST 22 UI/L. ALT 25 UI/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Truyền natri clorua 0,9% 500ml 1 chai TTM tốc độ nhanh, uống oresol bù nước.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Đã xử lý",
+    "trich": "Truyền dịch natri clorua 0,9% 500ml 1 chai truyền tĩnh mạch tốc độ nhanh, uống oresol bù nước."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Yêu cầu XN tổng phân tích tế bào máu, sinh hóa máu (ure, creatinin, điện giải), tổng phân tích nước tiểu.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Yêu cầu xét nghiệm",
+    "trich": "Tổng phân tích tế bào máu, sinh hóa máu ure creatinin điện giải đồ, tổng phân tích nước tiểu."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Paracetamol 500mg uống khi sốt. Esomeprazol 40mg Tiêm TM 1 lọ/ngày. Levofloxacin 500mg Truyền TM 1 chai/ngày. Oresol 1 gói pha uống khi khát.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "36/BV2",
+    "muc": "Chỉ định",
+    "trich": "Paracetamol 500mg uống khi sốt. Esomeprazol 40mg tiêm tĩnh mạch 1 lọ mỗi ngày. Levofloxacin 500mg truyền tĩnh mạch 1 chai mỗi ngày. Oresol 1 gói pha uống khi khát."
+   }
+  ]
+ },
+ {
+  "nhom": "Chăm sóc",
+  "noi_dung": "Theo dõi sát sinh hiệu, hướng dẫn ăn lỏng, thực hiện y lệnh truyền dịch.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "38/BV2",
+    "muc": "Can thiệp điều dưỡng",
+    "trich": "Theo dõi sát sinh hiệu, hướng dẫn chế độ ăn lỏng, thực hiện y lệnh truyền dịch."
+   }
+  ]
+ }
+]

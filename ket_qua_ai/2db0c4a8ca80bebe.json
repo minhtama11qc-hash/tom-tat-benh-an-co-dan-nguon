@@ -1,0 +1,255 @@
+[
+ {
+  "nhom": "Lý do vào viện",
+  "noi_dung": "Đau bụng vùng thượng vị.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Đau bụng vùng thượng vị."
+   },
+   {
+    "phieu": "29/BV2",
+    "muc": "Lý do vào viện",
+    "trich": "Đau bụng vùng thượng vị."
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh sử",
+  "noi_dung": "Đau bụng 2 ngày nay kèm nôn ói nhiều.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Quá trình bệnh lý",
+    "trich": "BN đau bụng 2 ngày nay kèm nôn ói nhiều."
+   }
+  ]
+ },
+ {
+  "nhom": "Dị ứng",
+  "noi_dung": "Không dị ứng.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "39/BV2",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   },
+   {
+    "phieu": "44/BV2",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   },
+   {
+    "phieu": "01/BV1",
+    "muc": "Dị ứng",
+    "trich": "Không"
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "THA 5 năm và ĐTĐ 3 năm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "THA 5 năm"
+   },
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "ĐTĐ 3 năm"
+   }
+  ]
+ },
+ {
+  "nhom": "Tiền sử",
+  "noi_dung": "Gia đình không ghi nhận bất thường.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử gia đình",
+    "trich": "Không ghi nhận bất thường."
+   }
+  ]
+ },
+ {
+  "nhom": "Thuốc đang dùng",
+  "noi_dung": "Uống losartan 50mg mỗi ngày và metformin 850mg mỗi ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "uống losartan 50mg mỗi ngày"
+   },
+   {
+    "phieu": "29/BV2",
+    "muc": "Tiền sử bản thân",
+    "trich": "uống metformin 850mg mỗi ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Đau nhiều, mạch nhanh, tỉnh táo, tiếp xúc tốt, da niêm hồng, không phù.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Toàn thân",
+    "trich": "BN đau nhiều, mạch nhanh. NB tỉnh táo, tiếp xúc tốt. Da niêm hồng. Không phù."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Tim đều rõ, phổi không rang, bụng mềm, ấn đau thượng vị.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Các bộ phận",
+    "trich": "Tim đều rõ. Phổi không rang. Bụng mềm, ấn đau thượng vị."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Điểm đau 7 điểm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "44/BV2",
+    "muc": "Đau",
+    "trich": "Điểm đau 7 điểm."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Thở đều không khó thở.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Hô hấp",
+    "trich": "Thở đều không khó thở."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Bụng chướng nhẹ, không đi cầu.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Tiêu hóa",
+    "trich": "Bụng chướng nhẹ, không đi cầu."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "Tiểu vàng trong.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "01/BV1",
+    "muc": "Thận - Tiết niệu - Sinh dục",
+    "trich": "Tiểu vàng trong."
+   }
+  ]
+ },
+ {
+  "nhom": "Khám và diễn biến",
+  "noi_dung": "09:00: NB nằm yên, giảm đau bụng nhiều, không nôn ói thêm.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "36/BV2",
+    "muc": "Diễn biến bệnh",
+    "trich": "09:00: NB nằm yên, giảm đau bụng nhiều, không nôn ói thêm."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Amylase máu 1200 U/L, Glucose máu 8,5 mmol/L.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Tóm tắt kết quả lâm sàng",
+    "trich": "Amylase máu 1200 U/L. Glucose máu 8,5 mmol/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Cận lâm sàng",
+  "noi_dung": "Lipase máu 1500 U/L, Bạch cầu 12,5 G/L.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Kết quả xét nghiệm",
+    "trich": "Lipase máu 1500 U/L. Bạch cầu 12,5 G/L."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Truyền dịch NaCl 0,9% và giảm đau.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "29/BV2",
+    "muc": "Đã xử lý",
+    "trich": "Truyền dịch NaCl 0,9% và giảm đau."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Yêu cầu xét nghiệm định lượng lipase và công thức máu.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "16/BV2",
+    "muc": "Yêu cầu xét nghiệm",
+    "trich": "Định lượng lipase và công thức máu."
+   }
+  ]
+ },
+ {
+  "nhom": "Điều trị",
+  "noi_dung": "Nhịn ăn uống và truyền dịch ringer lactate 1000 ml mỗi ngày.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "36/BV2",
+    "muc": "Chỉ định",
+    "trich": "Nhịn ăn uống và truyền dịch ringer lactate 1000 ml mỗi ngày."
+   }
+  ]
+ },
+ {
+  "nhom": "Chăm sóc",
+  "noi_dung": "Lập đường truyền tĩnh mạch và theo dõi sinh hiệu.",
+  "mo_hinh": "gemini-3.6-flash",
+  "nguon": [
+   {
+    "phieu": "38/BV2",
+    "muc": "Can thiệp điều dưỡng",
+    "trich": "Lập đường truyền tĩnh mạch và theo dõi sinh hiệu."
+   }
+  ]
+ }
+]

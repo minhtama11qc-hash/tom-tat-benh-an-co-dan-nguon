@@ -1,10 +1,10 @@
 {
   "ten": "Ca 9 – Nữ 29 tuổi, cơn hen phế quản",
-  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án; đã chuyển sang mẫu Thông tư 32/2023/TT-BYT",
   "duyet": "",
   "phieu": {
-    "PK-04": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG I",
+    "39/BV2": {
+      "Họ và tên": "ĐỖ THỊ PHƯƠNG",
       "Tuổi": "29",
       "Giới tính": "Nữ",
       "Lý do vào viện": "Khò khè, khó thở.",
@@ -13,78 +13,84 @@
       "Huyết áp": "130/80",
       "Nhịp thở": "26",
       "SpO2": "92",
+      "BMI": "20.8",
+      "Thang điểm Glasgow": "",
+      "Nguy cơ té ngã": "",
+      "Trạng thái tinh thần": "",
       "Dị ứng": "Không",
-      "Toàn thân, các cơ quan": "Mắc monitor theo dõi sinh hiệu, cho bệnh nhân thở oxy 2 lít/phút qua ống mũi.",
       "Kết quả phân loại mức độ cấp cứu": ""
     },
-    "PK-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG I",
+    "29/BV2": {
+      "Họ và tên": "ĐỖ THỊ PHƯƠNG",
       "Tuổi": "29",
       "Giới tính": "Nữ",
+      "Nghề nghiệp": "",
       "Khoa": "Nội tổng hợp",
-      "Dị ứng": "Không",
-      "Mạch": "98",
-      "Nhiệt độ": "37",
-      "Huyết áp": "120/80",
-      "Nhịp thở": "24",
-      "Cân nặng (kg)": "52",
-      "Chiều cao (cm)": "158",
-      "Chẩn đoán": "Hen phế quản (J45.9)",
       "Lý do vào viện": "Khò khè, khó thở.",
       "Quá trình bệnh lý": "Bệnh nhân khởi phát cơn khó thở từ 3 ngày nay, kèm ho khan và khò khè. Tự dùng thuốc xịt cắt cơn tại nhà không đỡ, vào viện.",
       "Tiền sử bản thân": "Hen phế quản 5 năm đang dùng salmeterol/fluticason 50/250mcg hai nhát mỗi ngày.",
       "Tiền sử gia đình": "Không ghi nhận bất thường.",
       "Toàn thân": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Không phù. Tuyến giáp không lớn.",
-      "Các cơ quan": "Phổi có rít và ran ngáy hai phế trường. Tim đều, T1 T2 rõ. Bụng mềm, không đau.",
-      "Cận lâm sàng": "Bạch cầu 11,2 G/L. Neutrophil 72%. Glucose máu 5,4 mmol/L. X quang phổi tăng sáng hai phế trường.",
-      "Đã xử lý": "Khí dung ventolin 2,5mg kết hợp budesonide 0,5mg."
+      "Mạch": "98",
+      "Nhiệt độ": "37",
+      "Huyết áp": "120/80",
+      "Nhịp thở": "24",
+      "Cân nặng (kg)": "52",
+      "Các bộ phận": "Phổi có rít và ran ngáy hai phế trường. Tim đều, T1 T2 rõ. Bụng mềm, không đau.",
+      "Tóm tắt kết quả lâm sàng": "Bạch cầu 11,2 G/L. Neutrophil 72%. Glucose máu 5,4 mmol/L. X quang phổi tăng sáng hai phế trường.",
+      "Chẩn đoán": "Hen phế quản (J45.9)",
+      "Đã xử lý": "Mắc monitor theo dõi sinh hiệu, cho bệnh nhân thở oxy 2 lít/phút qua ống mũi. Khí dung ventolin 2,5mg kết hợp budesonide 0,5mg."
     },
-    "HC-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG I",
+    "40/BV2": {
+      "Họ và tên": "ĐỖ THỊ PHƯƠNG",
       "Tuổi": "29",
       "Giới tính": "Nữ",
       "Khoa": "Nội tổng hợp",
-      "Địa chỉ": "(mô phỏng)",
+      "Địa chỉ": "Số 9 đường Ví Dụ, phường Mô Phỏng",
+      "Thân nhân cần báo tin": "Mẹ: Hồ Thị Cúc, 0000 000 009 (số giả)",
       "Thẻ BHYT": "Có",
       "Giấy chuyển viện": "Không"
     },
-    "PK-07": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG I",
+    "44/BV2": {
+      "Họ và tên": "ĐỖ THỊ PHƯƠNG",
       "Tuổi": "29",
       "Giới tính": "Nữ",
-      "Phòng": "303",
-      "Giường": "02",
+      "Chuyển từ": "Khoa Cấp cứu",
+      "Khoa": "Nội tổng hợp",
       "Chẩn đoán": "Hen phế quản (J45.9)",
+      "Đau": "Điểm đau 0.",
+      "Nguy cơ té ngã": "",
       "Dị ứng": "Không",
-      "Đánh giá đau": "Điểm đau 0.",
+      "Liều thở oxy": "",
+      "Dinh dưỡng": ""
+    },
+    "01/BV1": {
+      "Họ và tên": "ĐỖ THỊ PHƯƠNG",
+      "Tuổi": "29",
+      "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
+      "Giường": "",
+      "Dị ứng": "Không",
+      "Cân nặng (kg)": "52",
       "Hô hấp": "Thở co kéo cơ hô hấp phụ, nhịp thở 24 lần/phút.",
       "Tiêu hóa": "Bụng mềm, gan lách không sờ thấy.",
-      "Tiết niệu": "Cầu bàng quang âm tính, không tiểu buốt."
+      "Thận - Tiết niệu - Sinh dục": "Cầu bàng quang âm tính, không tiểu buốt.",
+      "Các xét nghiệm cận lâm sàng cần làm": "X quang phổi thẳng.",
+      "Chẩn đoán": "Hen phế quản (J45.9)"
     },
-    "DD-03": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG I",
+    "16/BV2": {
+      "Họ và tên": "ĐỖ THỊ PHƯƠNG",
       "Tuổi": "29",
       "Giới tính": "Nữ",
       "Khoa": "Nội tổng hợp",
       "Phòng": "",
       "Giường": "",
-      "Chẩn đoán": "",
-      "Cân nặng (kg)": "52",
-      "Chiều cao (cm)": "158",
-      "BMI < 20,5": "Không"
-    },
-    "CD-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG I",
-      "Giới tính": "Nữ",
-      "Khoa": "Nội tổng hợp",
-      "Phòng": "",
-      "Giường": "",
       "Chẩn đoán": "Hen phế quản (J45.9)",
-      "Nội dung chỉ định": "Công thức máu, sinh hóa máu, X quang phổi thẳng.",
+      "Yêu cầu xét nghiệm": "Công thức máu, sinh hóa máu.",
       "Kết quả xét nghiệm": "Ure 4,5 mmol/L. Creatinin 75 umol/L. AST 22 U/L."
     },
-    "CS-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG I",
+    "38/BV2": {
+      "Họ và tên": "ĐỖ THỊ PHƯƠNG",
       "Tuổi": "29",
       "Giới tính": "Nữ",
       "Khoa": "Nội tổng hợp",
@@ -97,16 +103,18 @@
       "Huyết áp": "120/70",
       "Nhịp thở": "20",
       "SpO2": "98",
+      "BMI": "20.8",
       "Can thiệp điều dưỡng": "Thực hiện y lệnh thuốc chính xác, theo dõi sát nhịp thở và SpO2."
     },
-    "TD-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG I",
+    "36/BV2": {
+      "Họ và tên": "ĐỖ THỊ PHƯƠNG",
       "Tuổi": "29",
       "Giới tính": "Nữ",
+      "Khoa": "Nội tổng hợp",
       "Phòng": "303",
       "Giường": "02",
       "Chẩn đoán": "Hen phế quản (J45.9)",
-      "Diễn biến": "09:00: Bệnh nhân bớt khó thở, phổi còn ít ran rít, mạch 84 lần/phút, huyết áp 120/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98%.",
+      "Diễn biến bệnh": "09:00: Bệnh nhân bớt khó thở, phổi còn ít ran rít, mạch 84 lần/phút, huyết áp 120/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98%.",
       "Chỉ định": "Methylprednisolon 40mg truyền tĩnh mạch 1 lọ mỗi ngày. Salbutamol 2,5mg khí dung khi khó thở."
     }
   },

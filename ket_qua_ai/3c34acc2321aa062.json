@@ -5,69 +5,33 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "39/BV2",
     "muc": "Lý do vào viện",
     "trich": "Khò khè, khó thở."
    }
   ]
  },
  {
-  "nhom": "Lý do vào viện",
-  "noi_dung": "Khò khè, khó thở.",
+  "nhom": "Dị ứng",
+  "noi_dung": "Không",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-04",
-    "muc": "Lý do vào viện",
-    "trich": "Khò khè, khó thở."
+    "phieu": "39/BV2",
+    "muc": "Dị ứng",
+    "trich": "Không"
    }
   ]
  },
  {
   "nhom": "Bệnh sử",
-  "noi_dung": "Khởi phát cơn khó thở từ 3 ngày nay, kèm ho khan và khò khè. Tự dùng thuốc xịt cắt cơn tại nhà không đỡ, vào viện.",
+  "noi_dung": "Bệnh nhân khởi phát cơn khó thở từ 3 ngày nay, kèm ho khan và khò khè.",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Quá trình bệnh lý",
-    "trich": "Bệnh nhân khởi phát cơn khó thở từ 3 ngày nay, kèm ho khan và khò khè. Tự dùng thuốc xịt cắt cơn tại nhà không đỡ, vào viện."
-   }
-  ]
- },
- {
-  "nhom": "Dị ứng",
-  "noi_dung": "Không",
-  "mo_hinh": "gemini-3.5-flash-lite",
-  "nguon": [
-   {
-    "phieu": "PK-01",
-    "muc": "Dị ứng",
-    "trich": "Không"
-   }
-  ]
- },
- {
-  "nhom": "Dị ứng",
-  "noi_dung": "Không",
-  "mo_hinh": "gemini-3.5-flash-lite",
-  "nguon": [
-   {
-    "phieu": "PK-04",
-    "muc": "Dị ứng",
-    "trich": "Không"
-   }
-  ]
- },
- {
-  "nhom": "Dị ứng",
-  "noi_dung": "Không",
-  "mo_hinh": "gemini-3.5-flash-lite",
-  "nguon": [
-   {
-    "phieu": "PK-07",
-    "muc": "Dị ứng",
-    "trich": "Không"
+    "trich": "Bệnh nhân khởi phát cơn khó thở từ 3 ngày nay, kèm ho khan và khò khè."
    }
   ]
  },
@@ -77,7 +41,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Tiền sử bản thân",
     "trich": "Hen phế quản 5 năm"
    }
@@ -85,11 +49,11 @@
  },
  {
   "nhom": "Thuốc đang dùng",
-  "noi_dung": "salmeterol/fluticason 50/250mcg hai nhát mỗi ngày.",
+  "noi_dung": "salmeterol/fluticason 50/250mcg hai nhát mỗi ngày",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Tiền sử bản thân",
     "trich": "salmeterol/fluticason 50/250mcg hai nhát mỗi ngày."
    }
@@ -101,7 +65,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Toàn thân",
     "trich": "Bệnh nhân tỉnh táo, tiếp xúc tốt. Không phù. Tuyến giáp không lớn."
    }
@@ -113,8 +77,8 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
-    "muc": "Các cơ quan",
+    "phieu": "29/BV2",
+    "muc": "Các bộ phận",
     "trich": "Phổi có rít và ran ngáy hai phế trường. Tim đều, T1 T2 rõ. Bụng mềm, không đau."
    }
   ]
@@ -125,45 +89,21 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
-    "muc": "Cận lâm sàng",
+    "phieu": "29/BV2",
+    "muc": "Tóm tắt kết quả lâm sàng",
     "trich": "Bạch cầu 11,2 G/L. Neutrophil 72%. Glucose máu 5,4 mmol/L. X quang phổi tăng sáng hai phế trường."
    }
   ]
  },
  {
   "nhom": "Điều trị",
-  "noi_dung": "Khí dung ventolin 2,5mg kết hợp budesonide 0,5mg.",
+  "noi_dung": "Mắc monitor theo dõi sinh hiệu, cho bệnh nhân thở oxy 2 lít/phút qua ống mũi. Khí dung ventolin 2,5mg kết hợp budesonide 0,5mg.",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-01",
+    "phieu": "29/BV2",
     "muc": "Đã xử lý",
-    "trich": "Khí dung ventolin 2,5mg kết hợp budesonide 0,5mg."
-   }
-  ]
- },
- {
-  "nhom": "Khám và diễn biến",
-  "noi_dung": "Mắc monitor theo dõi sinh hiệu, cho bệnh nhân thở oxy 2 lít/phút qua ống mũi.",
-  "mo_hinh": "gemini-3.5-flash-lite",
-  "nguon": [
-   {
-    "phieu": "PK-04",
-    "muc": "Toàn thân, các cơ quan",
-    "trich": "Mắc monitor theo dõi sinh hiệu, cho bệnh nhân thở oxy 2 lít/phút qua ống mũi."
-   }
-  ]
- },
- {
-  "nhom": "Khám và diễn biến",
-  "noi_dung": "Điểm đau 0.",
-  "mo_hinh": "gemini-3.5-flash-lite",
-  "nguon": [
-   {
-    "phieu": "PK-07",
-    "muc": "Đánh giá đau",
-    "trich": "Điểm đau 0."
+    "trich": "Mắc monitor theo dõi sinh hiệu, cho bệnh nhân thở oxy 2 lít/phút qua ống mũi. Khí dung ventolin 2,5mg kết hợp budesonide 0,5mg."
    }
   ]
  },
@@ -173,45 +113,33 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-07",
+    "phieu": "01/BV1",
     "muc": "Hô hấp",
     "trich": "Thở co kéo cơ hô hấp phụ, nhịp thở 24 lần/phút."
    }
   ]
  },
  {
-  "nhom": "Khám và diễn biến",
-  "noi_dung": "Bụng mềm, gan lách không sờ thấy.",
+  "nhom": "Điều trị",
+  "noi_dung": "X quang phổi thẳng.",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "PK-07",
-    "muc": "Tiêu hóa",
-    "trich": "Bụng mềm, gan lách không sờ thấy."
-   }
-  ]
- },
- {
-  "nhom": "Khám và diễn biến",
-  "noi_dung": "Cầu bàng quang âm tính, không tiểu buốt.",
-  "mo_hinh": "gemini-3.5-flash-lite",
-  "nguon": [
-   {
-    "phieu": "PK-07",
-    "muc": "Tiết niệu",
-    "trich": "Cầu bàng quang âm tính, không tiểu buốt."
+    "phieu": "01/BV1",
+    "muc": "Các xét nghiệm cận lâm sàng cần làm",
+    "trich": "X quang phổi thẳng."
    }
   ]
  },
  {
   "nhom": "Điều trị",
-  "noi_dung": "Công thức máu, sinh hóa máu, X quang phổi thẳng.",
+  "noi_dung": "Công thức máu, sinh hóa máu.",
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "CD-02",
-    "muc": "Nội dung chỉ định",
-    "trich": "Công thức máu, sinh hóa máu, X quang phổi thẳng."
+    "phieu": "16/BV2",
+    "muc": "Yêu cầu xét nghiệm",
+    "trich": "Công thức máu, sinh hóa máu."
    }
   ]
  },
@@ -221,7 +149,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "CD-02",
+    "phieu": "16/BV2",
     "muc": "Kết quả xét nghiệm",
     "trich": "Ure 4,5 mmol/L. Creatinin 75 umol/L. AST 22 U/L."
    }
@@ -233,7 +161,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "CS-02",
+    "phieu": "38/BV2",
     "muc": "Can thiệp điều dưỡng",
     "trich": "Thực hiện y lệnh thuốc chính xác, theo dõi sát nhịp thở và SpO2."
    }
@@ -245,8 +173,8 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "TD-01",
-    "muc": "Diễn biến",
+    "phieu": "36/BV2",
+    "muc": "Diễn biến bệnh",
     "trich": "09:00: Bệnh nhân bớt khó thở, phổi còn ít ran rít, mạch 84 lần/phút, huyết áp 120/70 mmHg, nhiệt độ 36,8 độ C, nhịp thở 20 lần/phút, SpO2 98%."
    }
   ]
@@ -257,7 +185,7 @@
   "mo_hinh": "gemini-3.5-flash-lite",
   "nguon": [
    {
-    "phieu": "TD-01",
+    "phieu": "36/BV2",
     "muc": "Chỉ định",
     "trich": "Methylprednisolon 40mg truyền tĩnh mạch 1 lọ mỗi ngày. Salbutamol 2,5mg khí dung khi khó thở."
    }

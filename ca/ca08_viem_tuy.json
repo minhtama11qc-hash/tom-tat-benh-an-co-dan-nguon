@@ -1,10 +1,10 @@
 {
   "ten": "Ca 8 – Nam 44 tuổi, viêm tụy cấp",
-  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án",
+  "nguon": "AI soạn (gemini-3.5-flash-lite), code cài lỗi; đã sửa tay lỗi gõ và đáp án; đã chuyển sang mẫu Thông tư 32/2023/TT-BYT",
   "duyet": "",
   "phieu": {
-    "PK-04": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG H",
+    "39/BV2": {
+      "Họ và tên": "BÙI VĂN TUẤN",
       "Tuổi": "44",
       "Giới tính": "Nam",
       "Lý do vào viện": "Đau bụng vùng thượng vị.",
@@ -13,78 +13,84 @@
       "Huyết áp": "130/80",
       "Nhịp thở": "22",
       "SpO2": "98",
+      "BMI": "22.5",
+      "Thang điểm Glasgow": "",
+      "Nguy cơ té ngã": "",
+      "Trạng thái tinh thần": "",
       "Dị ứng": "Không",
-      "Toàn thân, các cơ quan": "BN đau nhiều, mạch nhanh.",
       "Kết quả phân loại mức độ cấp cứu": ""
     },
-    "PK-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG H",
+    "29/BV2": {
+      "Họ và tên": "BÙI VĂN TUẤN",
       "Tuổi": "44",
       "Giới tính": "Nam",
+      "Nghề nghiệp": "",
       "Khoa": "Nội tổng hợp",
-      "Dị ứng": "Không",
+      "Lý do vào viện": "Đau bụng vùng thượng vị.",
+      "Quá trình bệnh lý": "BN đau bụng 2 ngày nay kèm nôn ói nhiều.",
+      "Tiền sử bản thân": "THA 5 năm uống losartan 50mg mỗi ngày và ĐTĐ 3 năm uống metformin 850mg mỗi ngày.",
+      "Tiền sử gia đình": "Không ghi nhận bất thường.",
+      "Toàn thân": "BN đau nhiều, mạch nhanh. NB tỉnh táo, tiếp xúc tốt. Da niêm hồng. Không phù.",
       "Mạch": "90",
       "Nhiệt độ": "37",
       "Huyết áp": "120/70",
       "Nhịp thở": "20",
       "Cân nặng (kg)": "65",
-      "Chiều cao (cm)": "170",
+      "Các bộ phận": "Tim đều rõ. Phổi không rang. Bụng mềm, ấn đau thượng vị.",
+      "Tóm tắt kết quả lâm sàng": "Amylase máu 1200 U/L. Glucose máu 8,5 mmol/L.",
       "Chẩn đoán": "Viêm tụy cấp (K85.9)",
-      "Lý do vào viện": "Đau bụng vùng thượng vị.",
-      "Quá trình bệnh lý": "BN đau bụng 2 ngày nay kèm nôn ói nhiều.",
-      "Tiền sử bản thân": "THA 5 năm uống losartan 50mg mỗi ngày và ĐTĐ 3 năm uống metformin 850mg mỗi ngày.",
-      "Tiền sử gia đình": "Không ghi nhận bất thường.",
-      "Toàn thân": "NB tỉnh táo, tiếp xúc tốt. Da niêm hồng. Không phù.",
-      "Các cơ quan": "Tim đều rõ. Phổi không rang. Bụng mềm, ấn đau thượng vị.",
-      "Cận lâm sàng": "Amylase máu 1200 U/L. Glucose máu 8,5 mmol/L.",
       "Đã xử lý": "Truyền dịch NaCl 0,9% và giảm đau."
     },
-    "HC-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG H",
+    "40/BV2": {
+      "Họ và tên": "BÙI VĂN TUẤN",
       "Tuổi": "44",
       "Giới tính": "Nam",
       "Khoa": "Nội tổng hợp",
-      "Địa chỉ": "(mô phỏng)",
+      "Địa chỉ": "Số 8 đường Ví Dụ, phường Mô Phỏng",
+      "Thân nhân cần báo tin": "Vợ: Lý Thị Yến, 0000 000 008 (số giả)",
       "Thẻ BHYT": "Có",
       "Giấy chuyển viện": "Không"
     },
-    "PK-07": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG H",
+    "44/BV2": {
+      "Họ và tên": "BÙI VĂN TUẤN",
       "Tuổi": "44",
       "Giới tính": "Nam",
-      "Phòng": "309",
-      "Giường": "01",
+      "Chuyển từ": "Khoa Cấp cứu",
+      "Khoa": "Nội tổng hợp",
       "Chẩn đoán": "Viêm tụy cấp (K85.9)",
+      "Đau": "Điểm đau 7 điểm.",
+      "Nguy cơ té ngã": "",
       "Dị ứng": "Không",
-      "Đánh giá đau": "Điểm đau 7 điểm.",
+      "Liều thở oxy": "",
+      "Dinh dưỡng": ""
+    },
+    "01/BV1": {
+      "Họ và tên": "BÙI VĂN TUẤN",
+      "Tuổi": "44",
+      "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
+      "Giường": "",
+      "Dị ứng": "Không",
+      "Cân nặng (kg)": "65",
       "Hô hấp": "Thở đều không khó thở.",
       "Tiêu hóa": "Bụng chướng nhẹ, không đi cầu.",
-      "Tiết niệu": "Tiểu vàng trong."
+      "Thận - Tiết niệu - Sinh dục": "Tiểu vàng trong.",
+      "Các xét nghiệm cận lâm sàng cần làm": "",
+      "Chẩn đoán": "Viêm tụy cấp (K85.9)"
     },
-    "DD-03": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG H",
+    "16/BV2": {
+      "Họ và tên": "BÙI VĂN TUẤN",
       "Tuổi": "44",
       "Giới tính": "Nam",
       "Khoa": "Nội tổng hợp",
       "Phòng": "",
       "Giường": "",
-      "Chẩn đoán": "",
-      "Cân nặng (kg)": "65",
-      "Chiều cao (cm)": "160",
-      "BMI < 20,5": "Không"
-    },
-    "CD-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG H",
-      "Giới tính": "Nam",
-      "Khoa": "Nội tổng hợp",
-      "Phòng": "",
-      "Giường": "",
       "Chẩn đoán": "Viêm tụy cấp (K85.9)",
-      "Nội dung chỉ định": "Định lượng lipase và công thức máu.",
+      "Yêu cầu xét nghiệm": "Định lượng lipase và công thức máu.",
       "Kết quả xét nghiệm": "Lipase máu 1500 U/L. Bạch cầu 12,5 G/L."
     },
-    "CS-02": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG H",
+    "38/BV2": {
+      "Họ và tên": "BÙI VĂN TUẤN",
       "Tuổi": "44",
       "Giới tính": "Nam",
       "Khoa": "Nội tổng hợp",
@@ -97,16 +103,18 @@
       "Huyết áp": "120/80",
       "Nhịp thở": "18",
       "SpO2": "99",
+      "BMI": "32.5",
       "Can thiệp điều dưỡng": "Lập đường truyền tĩnh mạch và theo dõi sinh hiệu."
     },
-    "TD-01": {
-      "Họ và tên": "NGƯỜI BỆNH MÔ PHỎNG H",
+    "36/BV2": {
+      "Họ và tên": "BÙI VĂN TUẤN",
       "Tuổi": "44",
       "Giới tính": "Nam",
+      "Khoa": "Nội tổng hợp",
       "Phòng": "309",
       "Giường": "01",
       "Chẩn đoán": "Viêm tụy cấp (K85.9)",
-      "Diễn biến": "09:00: NB nằm yên, giảm đau bụng nhiều, không nôn ói thêm.",
+      "Diễn biến bệnh": "09:00: NB nằm yên, giảm đau bụng nhiều, không nôn ói thêm.",
       "Chỉ định": "Nhịn ăn uống và truyền dịch ringer lactate 1000 ml mỗi ngày."
     }
   },
@@ -185,7 +193,7 @@
     ],
     "canh_bao": [
       "Chẩn đoán không khớp",
-      "Chiều cao không khớp"
+      "BMI không khớp"
     ]
   }
 }

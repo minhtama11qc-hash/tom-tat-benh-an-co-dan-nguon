@@ -7,28 +7,29 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+# Mẫu ban hành kèm Thông tư 32/2023/TT-BYT: BV1 ở Phụ lục XXVIII, BV2 ở Phụ lục XXIX. Xếp theo trình tự tiếp nhận.
 TEN_PHIEU = {
-    "PK-04": "Phiếu nhận định, phân loại tại khoa cấp cứu",
-    "HC-02": "Giấy cung cấp thông tin và cam kết nhập viện nội trú", "CD-02": "Phiếu xét nghiệm",
-    "PK-01": "Phiếu khám bệnh vào viện", "PK-07": "Phiếu nhận định ban đầu (điều dưỡng)",
-    "DD-03": "Phiếu sàng lọc dinh dưỡng", "CS-02": "Phiếu theo dõi và chăm sóc",
-    "TD-01": "Phiếu theo dõi điều trị"}
+    "39/BV2": "Phiếu nhận định – phân loại người bệnh tại khoa cấp cứu", "29/BV2": "Phiếu khám bệnh vào viện (chung)",
+    "40/BV2": "Giấy cung cấp thông tin và cam kết chung về nhập viện nội trú",
+    "44/BV2": "Phiếu bàn giao người bệnh chuyển khoa (dành cho điều dưỡng)", "01/BV1": "Bệnh án Nội khoa",
+    "16/BV2": "Phiếu xét nghiệm (chung)", "38/BV2": "Phiếu theo dõi và chăm sóc (cấp 2 – 3)",
+    "36/BV2": "Phiếu theo dõi điều trị"}
 NHOM = ["Lý do vào viện", "Bệnh sử", "Dị ứng", "Tiền sử", "Thuốc đang dùng",
         "Khám và diễn biến", "Cận lâm sàng", "Điều trị", "Chăm sóc"]
 # ô viết tự do -> nhóm mặc định (dùng cho bản không AI)
 TU_DO = {
     "Lý do vào viện": "Lý do vào viện", "Quá trình bệnh lý": "Bệnh sử", "Dị ứng": "Dị ứng",
     "Tiền sử bản thân": "Tiền sử", "Tiền sử gia đình": "Tiền sử", "Toàn thân": "Khám và diễn biến",
-    "Các cơ quan": "Khám và diễn biến", "Cận lâm sàng": "Cận lâm sàng", "Đã xử lý": "Điều trị",
-    "Đánh giá đau": "Khám và diễn biến", "Hô hấp": "Khám và diễn biến", "Tiêu hóa": "Khám và diễn biến",
-    "Tiết niệu": "Khám và diễn biến", "Diễn biến": "Khám và diễn biến", "Chỉ định": "Điều trị",
-    "Can thiệp điều dưỡng": "Chăm sóc",
-    "Toàn thân, các cơ quan": "Khám và diễn biến", "Nội dung chỉ định": "Điều trị",
-    "Kết quả xét nghiệm": "Cận lâm sàng"}
+    "Các bộ phận": "Khám và diễn biến", "Tóm tắt kết quả lâm sàng": "Cận lâm sàng", "Đã xử lý": "Điều trị",
+    "Đau": "Khám và diễn biến", "Liều thở oxy": "Điều trị", "Dinh dưỡng": "Chăm sóc",
+    "Hô hấp": "Khám và diễn biến", "Tiêu hóa": "Khám và diễn biến",
+    "Thận - Tiết niệu - Sinh dục": "Khám và diễn biến", "Các xét nghiệm cận lâm sàng cần làm": "Điều trị",
+    "Yêu cầu xét nghiệm": "Điều trị", "Kết quả xét nghiệm": "Cận lâm sàng",
+    "Can thiệp điều dưỡng": "Chăm sóc", "Diễn biến bệnh": "Khám và diễn biến", "Chỉ định": "Điều trị"}
 # sót câu có số hoặc tên thuốc ở các ô này thì phải báo rõ
-O_QUAN_TRONG = ["Tiền sử bản thân", "Cận lâm sàng", "Kết quả xét nghiệm", "Đã xử lý", "Chỉ định"]
+O_QUAN_TRONG = ["Tiền sử bản thân", "Tóm tắt kết quả lâm sàng", "Kết quả xét nghiệm", "Đã xử lý", "Liều thở oxy", "Chỉ định"]
 O_CHUNG = ["Họ và tên", "Tuổi", "Giới tính", "Khoa", "Phòng", "Giường", "Chẩn đoán", "Dị ứng",
-           "Cân nặng (kg)", "Chiều cao (cm)"]
+           "Cân nặng (kg)", "BMI"]
 # Danh mục rút gọn cho demo, CẦN người có chuyên môn duyệt và mở rộng.
 NHOM_THUOC = {"penicillin": ["penicillin", "amoxicillin", "ampicillin", "piperacillin", "oxacillin"]}
 # Ngưỡng bắt lỗi gõ nhầm, không phải ngưỡng bệnh lý.
@@ -271,21 +272,11 @@ def canh_bao(phieu):
         if len({chuan(x) for x in v.values()}) > 1:
             bao(f"{muc} không khớp", "Cao" if muc in ("Họ và tên", "Giới tính") else "Vừa",
                 "; ".join(f"{ma}: {x}" for ma, x in v.items()), [(ma, muc) for ma in v])
-    for muc, lech, ten in (("Cân nặng (kg)", 2, "Cân nặng"), ("Chiều cao (cm)", 3, "Chiều cao")):
+    for muc, lech, ten in (("Cân nặng (kg)", 2, "Cân nặng"), ("BMI", 1, "BMI")):
         v = {ma: so(x) for ma, x in cac(muc).items() if so(x) is not None}
         if v and max(v.values()) - min(v.values()) > lech:
             bao(f"{ten} không khớp", "Vừa", "; ".join(f"{ma}: {x:g}" for ma, x in v.items()),
                 [(ma, muc) for ma in v])
-
-    # BMI tính lại so với ô đã chọn trên DD-03
-    d = phieu.get("DD-03", {})
-    cn, cc = so(d.get("Cân nặng (kg)", "")), so(d.get("Chiều cao (cm)", ""))
-    chon = chuan(d.get("BMI < 20,5", ""))
-    if cn and cc and chon in ("có", "không"):
-        bmi = cn / (cc / 100) ** 2
-        if (bmi < 20.5) != (chon == "có"):
-            bao("BMI không khớp", "Vừa", f"DD-03 chọn “BMI < 20,5: {d['BMI < 20,5']}” nhưng tính ra {bmi:.1f}",
-                [("DD-03", "BMI < 20,5"), ("DD-03", "Cân nặng (kg)")])
 
     # Số ngoài khoảng có thể xảy ra
     for muc, (thap, cao) in KHOANG.items():

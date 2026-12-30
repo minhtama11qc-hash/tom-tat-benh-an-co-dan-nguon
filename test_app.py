@@ -28,11 +28,7 @@ assert any("trùng nhóm dị ứng" in m.value for m in at.markdown)
 nut(at, "Làm lại từ đầu").click().run()
 assert con(at) == ["#### Cần bạn xem: 3 việc"]
 nut(at, "penicillin").click().run()
-nut(at, "**52**").click().run()  # 52 kg -> ô BMI sai, phải hỏi
-assert any("BMI < 20,5" in m.value for m in at.markdown) and len(con(at)) == 1
-nut(at, "Làm lại từ đầu").click().run()
-nut(at, "penicillin").click().run()
-nut(at, "**62**").click().run()  # cân nặng đúng -> cảnh báo BMI tự hết
+nut(at, "**62**").click().run()
 assert con(at) == ["#### Cần bạn xem: 1 việc"], con(at)
 nut(at, "Cần đổi thuốc").click().run()
 assert not at.exception and not con(at) and at.success
@@ -58,10 +54,10 @@ def gia(phieu, goi_moi=False):
     if len(goi) == 1:
         raise loi.LoiAI("hết hạn mức (mã 429)")
     return [{"mo_hinh": "m", "nhom": "Thuốc đang dùng", "noi_dung": "amlodipin 5mg/ngày, metformin 1000mg/ngày", "nguon": [
-        {"phieu": "PK-01", "muc": "Tiền sử bản thân", "trich": "amlodipin 5mg/ngày"},
-        {"phieu": "PK-01", "muc": "Tiền sử bản thân", "trich": "metformin 1000mg/ngày"}]},
+        {"phieu": "29/BV2", "muc": "Tiền sử bản thân", "trich": "amlodipin 5mg/ngày"},
+        {"phieu": "29/BV2", "muc": "Tiền sử bản thân", "trich": "metformin 1000mg/ngày"}]},
         {"mo_hinh": "m", "nhom": "Điều trị", "noi_dung": "Amoxicillin/clavulanat 1,2g", "nguon": [
-            {"phieu": "TD-01", "muc": "Chỉ định", "trich": "Amoxicillin/clavulanat 1,2g"}]}]
+            {"phieu": "36/BV2", "muc": "Chỉ định", "trich": "Amoxicillin/clavulanat 1,2g"}]}]
 
 
 loi.cau_hinh_ai, loi.trich_ai = lambda: ("Giả", "x", "http://x", ["mo-hinh"]), gia
